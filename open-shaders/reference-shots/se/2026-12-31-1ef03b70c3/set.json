@@ -1,0 +1,216 @@
+{
+ "game": "se",
+ "set": "2026-12-31-1ef03b70c3",
+ "build": "dev 1ef03b70c3",
+ "commit": "1ef03b70c3",
+ "taken": "2026-12-31T14:12",
+ "approved": "2026-12-31",
+ "size": [
+  2560,
+  1440
+ ],
+ "views": [
+  {
+   "name": "whiterun-wall",
+   "file": "whiterun-wall.jpg",
+   "shows": "city wall, stream, grass, rock meshes; sun shadows",
+   "camera": [
+    18887.2,
+    -11243.1,
+    -3550.2,
+    0.3,
+    0.7854
+   ],
+   "go": "coc WhiterunExterior01",
+   "weather": "81a",
+   "hour": 12
+  },
+  {
+   "name": "whiterun-far",
+   "file": "whiterun-far.jpg",
+   "shows": "distant land and buildings, terrain shadows, haze",
+   "camera": [
+    18887.2,
+    -11243.1,
+    549.8,
+    0.35,
+    1.5708
+   ],
+   "go": "coc WhiterunExterior01",
+   "weather": "81a",
+   "hour": 12
+  },
+  {
+   "name": "city-inside",
+   "file": "city-inside.jpg",
+   "shows": "city worldspace on borrowed land, roofs, dense objects",
+   "camera": [
+    22751.1,
+    -2893.5,
+    -1485.6,
+    0.35,
+    1.5708
+   ],
+   "go": "cow WhiterunWorld 5 -1",
+   "weather": "81a",
+   "hour": 12
+  },
+  {
+   "name": "stones-ground",
+   "file": "stones-ground.jpg",
+   "shows": "close ground: terrain blending, parallax, plants, contact shadows",
+   "camera": [
+    3266.9,
+    -59044.2,
+    1626.3,
+    0.55,
+    3.1416
+   ],
+   "go": "coc GuardianStones",
+   "weather": "81a",
+   "hour": 12
+  },
+  {
+   "name": "shore-lake",
+   "file": "shore-lake.jpg",
+   "shows": "water, shore wetness, pine forest",
+   "camera": [
+    3333.5,
+    -59015.6,
+    4055.7,
+    0.45,
+    4.7124
+   ],
+   "go": "coc GuardianStones",
+   "weather": "81a",
+   "hour": 12
+  },
+  {
+   "name": "first-person-sword",
+   "file": "first-person-sword.jpg",
+   "shows": "first-person arms and weapon; not in VR, which has no hands without a headset",
+   "camera": "first",
+   "go": "coc GuardianStones",
+   "weather": "81a",
+   "hour": 12
+  },
+  {
+   "name": "snow-college",
+   "file": "snow-college.jpg",
+   "shows": "snow, ice, sea, large architecture",
+   "camera": [
+    109886.6,
+    105940.2,
+    -7491.1,
+    0.3,
+    0.7854
+   ],
+   "go": "coc WinterholdExterior01",
+   "weather": "81a",
+   "hour": 12
+  },
+  {
+   "name": "snow-town",
+   "file": "snow-town.jpg",
+   "shows": "snow on roofs and land, snowy trees",
+   "camera": [
+    109886.6,
+    105940.2,
+    -7491.1,
+    0.3,
+    2.3562
+   ],
+   "go": "coc WinterholdExterior01",
+   "weather": "81a",
+   "hour": 12
+  },
+  {
+   "name": "reach-ruins",
+   "file": "reach-ruins.jpg",
+   "shows": "Dwemer stone and metal, steps, stream",
+   "camera": [
+    -171077.2,
+    7146.8,
+    -2908.0,
+    0.3,
+    3.927
+   ],
+   "go": "coc MarkarthExterior01",
+   "weather": "81a",
+   "hour": 12
+  },
+  {
+   "name": "reach-valley",
+   "file": "reach-valley.jpg",
+   "shows": "grass, rocks, distant cliffs",
+   "camera": [
+    -171077.2,
+    7146.8,
+    -2908.0,
+    0.3,
+    2.3562
+   ],
+   "go": "coc MarkarthExterior01",
+   "weather": "81a",
+   "hour": 12
+  },
+  {
+   "name": "rain-wall",
+   "file": "rain-wall.jpg",
+   "shows": "rain, wet surfaces, fog, overcast sky; a storm varies too much to compare",
+   "camera": [
+    18887.2,
+    -11243.1,
+    -3550.2,
+    0.1,
+    0.7854
+   ],
+   "go": "coc WhiterunExterior01",
+   "weather": "c821f",
+   "hour": 12
+  },
+  {
+   "name": "night-wall",
+   "file": "night-wall.jpg",
+   "shows": "night: moon and stars, torch light on the wall",
+   "camera": [
+    18936.1,
+    -11225.6,
+    -4176.3,
+    -0.1,
+    0.0
+   ],
+   "go": "coc WhiterunExterior01",
+   "weather": "81a",
+   "hour": 23
+  },
+  {
+   "name": "dragonsreach-hall",
+   "file": "dragonsreach-hall.jpg",
+   "shows": "interior: many lights, window light, wood and stone",
+   "camera": [
+    -448.0,
+    -128.0,
+    -168.0,
+    0.0,
+    0.0
+   ],
+   "go": "coc WhiterunDragonsreach",
+   "hour": 12
+  },
+  {
+   "name": "player-front",
+   "file": "player-front.jpg",
+   "shows": "skin, hair, cloth and light on a person; not in VR, where the body has no pose without a headset",
+   "camera": [
+    -448,
+    0,
+    -215,
+    0.03,
+    3.1416
+   ],
+   "go": "coc WhiterunDragonsreach",
+   "hour": 12
+  }
+ ]
+}
