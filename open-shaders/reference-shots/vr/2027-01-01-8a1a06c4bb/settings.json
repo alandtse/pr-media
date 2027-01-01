@@ -1,0 +1,4739 @@
+{
+ "Advanced": {
+  "Background Compiler Threads": 29,
+  "Compiler Threads": 30,
+  "Content Store": true,
+  "Content Store Max MB": 18432,
+  "Developer Mode": true,
+  "Dump Shaders": false,
+  "Frame Annotations": true,
+  "Log Level": 1,
+  "Partial Precision": false,
+  "Refraction Scale": 1.0,
+  "Shader Defines": "",
+  "Tracy Per-Draw Zones": false,
+  "Use FileWatcher": true
+ },
+ "Advanced Skin": {
+  "EnableSkin": true,
+  "ExtraSkinWetness": 0.0,
+  "FullSweat": 0.15000000596046448,
+  "StartSweat": 0.75,
+  "WetFadeTime": 10.0,
+  "WetParams": [
+   512.0,
+   0.699999988079071,
+   10.0,
+   4.0
+  ]
+ },
+ "CS Utility": {
+  "ambientLightColor": {
+   "gammaOffset": 0.0,
+   "saturation": 1.0
+  },
+  "ambientLightMult": 1.0,
+  "bloomEnhancement": {
+   "Default": {
+    "BloomSaturation": 0.8999999761581421,
+    "BloomTint": [
+     1.0,
+     0.9800000190734863,
+     0.9399999976158142
+    ],
+    "CompressionCeiling": 1.5,
+    "CompressionThreshold": 0.0,
+    "EnhancementIntensity": 1.0,
+    "HaloRadius": 3.5,
+    "HaloSpread": 0.8500000238418579
+   },
+   "Dreamy": {
+    "BloomSaturation": 0.8500000238418579,
+    "BloomTint": [
+     0.6470588445663452,
+     0.8039215803146362,
+     1.0
+    ],
+    "CompressionCeiling": 0.8999999761581421,
+    "CompressionThreshold": 0.07999999821186066,
+    "EnhancementIntensity": 2.5,
+    "HaloRadius": 4.0,
+    "HaloSpread": 0.7200000286102295
+   },
+   "Enabled": 0,
+   "Fantasy": {
+    "BloomSaturation": 1.2999999523162842,
+    "BloomTint": [
+     1.0,
+     0.9800000190734863,
+     0.9399999976158142
+    ],
+    "CompressionCeiling": 0.6700000166893005,
+    "CompressionThreshold": 0.0,
+    "EnhancementIntensity": 4.0,
+    "HaloRadius": 5.0,
+    "HaloSpread": 1.0
+   },
+   "SelectedPreset": 0
+  },
+  "cloudBrightness": 1.0,
+  "cloudGammaOffset": 0.0,
+  "cloudSaturation": 1.0,
+  "directionalLightColor": {
+   "gammaOffset": 0.0,
+   "saturation": 1.0
+  },
+  "directionalLightMult": 1.0,
+  "effectBrightness": 1.0,
+  "effectColor": {
+   "gammaOffset": 0.0,
+   "saturation": 1.0
+  },
+  "effectLightingColor": {
+   "gammaOffset": 0.0,
+   "saturation": 1.0
+  },
+  "effectLightingMult": 1.0,
+  "emitColor": {
+   "gammaOffset": 0.0,
+   "saturation": 1.0
+  },
+  "emitColorMult": 1.0,
+  "fogAlphaGammaOffset": 0.0,
+  "fogGammaOffset": 0.0,
+  "fogIntensity": 1.0,
+  "fogSaturation": 1.0,
+  "glowmapColor": {
+   "gammaOffset": 0.0,
+   "saturation": 1.0
+  },
+  "glowmapMult": 1.0,
+  "linearOmnidirectionalBulbColor": {
+   "gammaOffset": 0.0,
+   "saturation": 1.0
+  },
+  "linearOmnidirectionalBulbMult": 1.0,
+  "linearPointLightColor": {
+   "gammaOffset": 0.0,
+   "saturation": 1.0
+  },
+  "linearPointLightMult": 1.0,
+  "linearSpotlightColor": {
+   "gammaOffset": 0.0,
+   "saturation": 1.0
+  },
+  "linearSpotlightMult": 1.0,
+  "omnidirectionalBulbColor": {
+   "gammaOffset": 0.0,
+   "saturation": 1.0
+  },
+  "omnidirectionalBulbMult": 1.0,
+  "pointLightColor": {
+   "gammaOffset": 0.0,
+   "saturation": 1.0
+  },
+  "pointLightMult": 1.0,
+  "sceneBrightness": 1.0,
+  "sceneColor": {
+   "gammaOffset": 0.0,
+   "saturation": 1.0
+  },
+  "sceneDof": {
+   "baseline": {
+    "autoFocus": false,
+    "autoFocusSettings": {
+     "blurMultiplier": 1.0,
+     "farBlur": 0.0,
+     "farDistance": 0.0,
+     "farRange": 0.0,
+     "nearBlur": 0.0,
+     "nearDistance": 0.0,
+     "nearRange": 0.0
+    },
+    "blurRadius": 2,
+    "distance": 0.0,
+    "excludeSky": false,
+    "mode": 2,
+    "range": 0.0,
+    "strength": 0.0
+   },
+   "locked": false,
+   "values": {
+    "autoFocus": false,
+    "autoFocusSettings": {
+     "blurMultiplier": 1.0,
+     "farBlur": 0.0,
+     "farDistance": 0.0,
+     "farRange": 0.0,
+     "nearBlur": 0.0,
+     "nearDistance": 0.0,
+     "nearRange": 0.0
+    },
+    "blurRadius": 2,
+    "distance": 0.0,
+    "excludeSky": false,
+    "mode": 2,
+    "range": 0.0,
+    "strength": 0.0
+   }
+  },
+  "skyBrightness": 1.0,
+  "skyGammaOffset": 0.0,
+  "skySaturation": 1.0,
+  "skyStaticBrightness": 1.0,
+  "skyStaticColor": {
+   "gammaOffset": 0.0,
+   "saturation": 1.0
+  },
+  "skyStaticTransparency": 0.0,
+  "spotlightColor": {
+   "gammaOffset": 0.0,
+   "saturation": 1.0
+  },
+  "spotlightMult": 1.0,
+  "sunGlareColor": {
+   "gammaOffset": 0.0,
+   "saturation": 1.0
+  },
+  "sunGlareIntensity": 1.0,
+  "underwaterDof": {
+   "baseline": {
+    "autoFocus": false,
+    "autoFocusSettings": {
+     "blurMultiplier": 1.0,
+     "farBlur": 0.0,
+     "farDistance": 0.0,
+     "farRange": 0.0,
+     "nearBlur": 0.0,
+     "nearDistance": 0.0,
+     "nearRange": 0.0
+    },
+    "blurRadius": 2,
+    "distance": 0.0,
+    "excludeSky": false,
+    "mode": 2,
+    "range": 0.0,
+    "strength": 0.0
+   },
+   "locked": false,
+   "values": {
+    "autoFocus": false,
+    "autoFocusSettings": {
+     "blurMultiplier": 1.0,
+     "farBlur": 0.0,
+     "farDistance": 0.0,
+     "farRange": 0.0,
+     "nearBlur": 0.0,
+     "nearDistance": 0.0,
+     "nearRange": 0.0
+    },
+    "blurRadius": 2,
+    "distance": 0.0,
+    "excludeSky": false,
+    "mode": 2,
+    "range": 0.0,
+    "strength": 0.0
+   }
+  },
+  "useAmbientEffectLighting": false,
+  "vlGammaOffset": 0.0,
+  "vlIntensity": 1.0,
+  "vlSaturation": 1.0,
+  "water": {
+   "brightness": 1.0,
+   "causticsDispersion": 1.0,
+   "causticsSpeed": 1.0,
+   "causticsStrength": 1.0,
+   "causticsTiling": 1.0,
+   "fresnelMax": 1.0,
+   "fresnelMin": 0.0,
+   "muddiness": 1.0,
+   "parallaxQuality": 16,
+   "parallaxStrength": 1.0,
+   "reflectionAmount": 1.0,
+   "refractionAmount": 1.0,
+   "sunSpecularMultiplier": 1.0,
+   "waveAmplitude": 1.0
+  },
+  "waterGammaOffset": 0.0
+ },
+ "Cloud Relight": {
+  "cloudOriginalMix": 0.6800000071525574,
+  "cloudRelightMix": 1.0,
+  "enabled": 1,
+  "silverLiningMix": 1.0,
+  "silverLiningSpread": 0.0
+ },
+ "Detail Maps": {
+  "AlbedoStrength": 1.0,
+  "Enabled": true,
+  "FadeEnd": 1200.0,
+  "FadeStart": 400.0,
+  "NormalStrength": 1.0,
+  "RoughnessStrength": 1.0,
+  "Tiling": 1.0
+ },
+ "Developer Tools": {
+  "RenderDoc": {
+   "Capture Frame Count": 1,
+   "Enable RenderDoc Capture": false
+  }
+ },
+ "Disable at Boot": {
+  "AtmosphericOptics": false,
+  "DX12": true,
+  "DetailMaps": false,
+  "PhysicalBlood": false,
+  "PhysicalLeaves": false,
+  "PhysicalSnow": false,
+  "ProceduralAurora": false,
+  "ScreenSpacePhysicalParticles": false,
+  "Skin": false,
+  "SnowDeformation": false,
+  "TreeWind": false,
+  "UnifiedWater": false
+ },
+ "Dynamic Cubemaps": {
+  "EnabledCreator": 0,
+  "EnabledSSR": 1
+ },
+ "Effects11": {
+  "IgnorePresetParticles": false,
+  "presetLocation": "."
+ },
+ "Exponential Height Fog": {
+  "distanceHazeFadeDistance": 60000.0,
+  "distanceHazeMaxOpacity": 0.0,
+  "distanceHazeStartDistance": 15000.0,
+  "fogLightingInfluence": 0.3499999940395355,
+  "mistDriftSpeed": 1000.0,
+  "mistFollowWind": 1,
+  "mistRange": 8192.0,
+  "mistSize": 4096.0,
+  "mistStrength": 0.10000000149011612,
+  "mistWindMultiplier": 1.0,
+  "mistsEnabled": 1,
+  "useVanillaFogSettings": 0,
+  "vanillaFogStrength": 1.25,
+  "volumetricFogNoiseType": 0
+ },
+ "Extended Materials": {
+  "EnableComplexMaterial": 1,
+  "EnableHeightBlending": 1,
+  "EnableParallax": 1,
+  "EnableParallaxWarpingFix": 1,
+  "EnableShadows": 1,
+  "EnableTerrain": 0
+ },
+ "Extended Translucency": {
+  "AlphaMode": 3,
+  "AlphaReduction": 0.15000000596046448,
+  "AlphaSoftness": 0.0,
+  "AlphaStrength": 0.0,
+  "SkinnedOnly": true
+ },
+ "Favorites": {
+  "HairPhysics": true,
+  "LightLimitFix": true,
+  "Upscaling": true
+ },
+ "Foliage Lighting": {
+  "Enable": 1,
+  "EnableFoliageAmbientBoost": 0,
+  "EnableFoliageAmbientFlip": 1,
+  "EnableFoliageScattering": 1,
+  "EnableGrassScattering": 1,
+  "FoliageAmbientAmount": 0.25
+ },
+ "Fur Shells": {
+  "BodyLength": 0.4000000059604645,
+  "Droop": 0.15000000596046448,
+  "Enabled": true,
+  "FadeEnd": 2500.0,
+  "FadeStart": 700.0,
+  "HideCoveredFur": true,
+  "InertiaDroopExponent": 0.5,
+  "InertiaFrequency": 3.819999933242798,
+  "InertiaGain": 2.0,
+  "InertiaLengthExponent": 0.5,
+  "InertiaMaxBend": 1.0,
+  "InertiaPreset": 0,
+  "InertiaStrength": 1.0,
+  "Length": 1.2000000476837158,
+  "MinFurPixels": 0.0,
+  "OverlayFur": true,
+  "RootDarkening": 0.6000000238418579,
+  "RootThreshold": 0.0,
+  "ShellColor": 1.0,
+  "ShellCount": 12,
+  "ShowTouchEdges": false,
+  "TipThreshold": 1.0,
+  "TouchStrength": 1.0,
+  "WetStrength": 1.0,
+  "WindStrength": 1.0
+ },
+ "General": {
+  "Enable Async": true,
+  "Enable Disk Cache": true,
+  "Enable Shaders": true,
+  "Language": "en",
+  "Post Processing Mode": "Vanilla",
+  "Post Processing Mode Pack Revision": 5,
+  "Skip Unchanged Shaders": true
+ },
+ "Grass Collision": {
+  "CollisionImpactStrength": 3.0,
+  "CollisionRadiusScale": 1.0,
+  "CompressionHeight": 10.0,
+  "CompressionRecovery": 0.25,
+  "Damping": 7.5,
+  "EnableGrassCollision": true,
+  "GrassInteractionRadius": 25.0,
+  "MaximumBend": 89.0,
+  "MaximumCompressibleGrassHeight": 40.0,
+  "MaximumCompression": 0.20000000298023224,
+  "SpringStrength": 5.0
+ },
+ "Grass Lighting": {
+  "BasicGrassBrightness": 0.800000011920929,
+  "ComplexGrassThreshold": 0.029999999329447746,
+  "EnableWrappedLighting": 0,
+  "FarLODBrightness": 1.0,
+  "Glossiness": 20.0,
+  "MidLODBrightness": 1.0,
+  "OverrideComplexGrassSettings": 1,
+  "SpecularStrength": 0.5,
+  "SubsurfaceScatteringAmount": 1.0
+ },
+ "Grass Optimizations": {
+  "CostBiasStartDistance": 6000.0,
+  "EnableFarLOD": true,
+  "EnableMeshLOD": false,
+  "EnableMidLOD": true,
+  "EnableOcclusionCulling": true,
+  "Enabled": true,
+  "FarLODPixelSize": 4.0,
+  "FullDetailPixelSize": 16.0,
+  "InvisibleFadeCull": 0.0,
+  "MeshCostBias": 0.3999999463558197,
+  "MeshLODBandPixels": 3.0,
+  "MidLODPixelSize": 8.0,
+  "MinDensity": 0.029999999329447746,
+  "RenderDistanceOverride": 0.0,
+  "SimpleShadingPixelSize": 0.0
+ },
+ "HDR Display": {
+  "dontShowHDRWarning": false,
+  "enableHDR": false,
+  "hdrAutoDetected": false,
+  "hdrPaperWhite": 203,
+  "hdrPeakNits": 1000,
+  "hdrUIBrightness": 1.0
+ },
+ "Hair Specular": {
+  "BaseColorMult": 1.5,
+  "DiffuseIndirectMult": 1.0,
+  "DiffuseMult": 1.0,
+  "EnableSelfShadow": 1,
+  "EnableTangentShift": 1,
+  "Enabled": 1,
+  "HairGlossiness": 70.0,
+  "HairMode": 1,
+  "HairSaturation": 1.0,
+  "PrimaryTangentShift": 0.5,
+  "SecondaryTangentShift": -0.25,
+  "SelfShadowExponent": 0.10000000149011612,
+  "SelfShadowScale": 2.5,
+  "SelfShadowStrength": 1.0,
+  "SpecularIndirectMult": 1.0,
+  "SpecularMult": 1.0,
+  "Transmission": 1.0
+ },
+ "Interior Sun": {
+  "ForceDoubleSidedRendering": true,
+  "InteriorShadowDistance": 5000.0
+ },
+ "LOD Blending": {
+  "DisableTerrainVertexColors": 0,
+  "LODObjectBrightness": 1.0,
+  "LODObjectGamma": 1.0,
+  "LODObjectSnowBrightness": 1.0,
+  "LODObjectSnowGamma": 1.0,
+  "LODTerrainBrightness": 1.0,
+  "LODTerrainGamma": 1.0
+ },
+ "LOD Shadows": {
+  "DepthBias": 8.0,
+  "UpdateBudgetMs": 0.10000000149011612
+ },
+ "Light Limit Fix": {
+  "BillboardBrightness": 1.0,
+  "BillboardRadius": 1.0,
+  "ContactShadowDepthThickness": 16.0,
+  "ContactShadowLength": 8.0,
+  "ContactShadowMaxDistance": 1024.0,
+  "ContactShadowMaxSteps": 4,
+  "ContactShadowMinIntensity": 0.25,
+  "EnableContactShadows": false,
+  "EnableParticleContactShadows": false,
+  "EnableParticleLights": true,
+  "EnableParticleLightsCulling": true,
+  "EnableParticleLightsDetection": true,
+  "EnableParticleLightsOptimization": true,
+  "JsonPlacedLightIntensity": 1.0,
+  "JsonPlacedLightsInteriorsOnly": false,
+  "JsonPlacedLightsPortalStrictOnly": false,
+  "LightAttachRefreshFrames": 60,
+  "MaxParticleDistance": 6000.0,
+  "MaxParticlesPerEmitter": 256,
+  "ParticleBrightness": 1.0,
+  "ParticleClusterThreshold": 32.0,
+  "ParticleLightsSaturation": 1.0,
+  "ParticleRadius": 1.0,
+  "ShadowSettings": {
+   "AllowDrawNewLight": true,
+   "AtlasResolution": 8192,
+   "BudgetMode": 1,
+   "CasterCullAngularMin": 0.0,
+   "ConvertExcessToNormal": true,
+   "ConvertedShadowSlots": 32,
+   "DemandTileCap": true,
+   "Enabled": true,
+   "FlickerShadowMode": 2,
+   "ForceEnablePortalStrictHemi": true,
+   "ForceEnablePortalStrictOmni": true,
+   "ForceEnablePortalStrictSpot": false,
+   "ImportanceMaxScale": 2.0,
+   "ImportanceMinScale": 0.05000000074505806,
+   "MatchShadowToLightFade": true,
+   "MaxRedrawPerFrame": 16,
+   "PromoteNormalToShadow": true,
+   "ProtectPlayerShadows": true,
+   "RedrawBudgetFormula": "1 + isinterior",
+   "RedrawBudgetMs": 7.0,
+   "RedrawDueGateEnabled": true,
+   "RedrawIntervalFormula": "min(10, (max(0, min(lightdistance, playerlightdistance) - lightradius * 0.5) / 500) / max(0.5, lightintensity)) * (lightconverted * 5 + 1) - min(lightdisplacement / 5, 10)",
+   "RedrawIntervalMaxFrames": 20.0,
+   "ScoreFormula": "max(lightscreenarea, 0.3 * max(lightattcam, lightattplayer)) * (0.5 + 0.5 * min(lightlum, 2) / 2) * (1 + max(0, 1 - lightframessincerender / 8) * 0.2)",
+   "ShadowAtlas": true,
+   "ShadowImpactFloor": 0.0,
+   "ShadowLightCount": 16,
+   "SkipZeroDemandRedraw": true,
+   "SpotLitRegion": true,
+   "TolerantSplitCache": true,
+   "WarpVisibilityGate": true,
+   "WarpZeroDemandSkip": true
+  },
+  "ShowShadowOverlay": false,
+  "SkipRedundantLightAttach": true,
+  "SunLitHair": true
+ },
+ "Linear Lighting": {
+  "ambientMult": 1.0,
+  "conversionSaturation": 0.9200000166893005
+ },
+ "Menu": {
+  "AnimationSpeed": 1.0,
+  "AutoHideFeatureList": false,
+  "BackgroundShaderCompilationOnBoot": true,
+  "CSEditorToggleKey": [
+   16,
+   35
+  ],
+  "EffectToggleKey": 106,
+  "Effects11EditorKey": [
+   17,
+   35
+  ],
+  "Effects11ToggleKey": [
+   16,
+   106
+  ],
+  "EnableShaderBlocking": false,
+  "FeatureListFilter": 0,
+  "FeatureListSort": 1,
+  "FirstTimeSetupCompleted": false,
+  "HideCompilationHUDInVR": false,
+  "LastSettingsSection": "Developer",
+  "OverlayToggleKey": 121,
+  "RecentFeatures": [
+   "AtmosphericOptics",
+   "LightLimitFix",
+   "PhysicalBlood",
+   "Effects11",
+   "DynamicCubemaps",
+   "PostProcessing"
+  ],
+  "ReduceUIAnimations": false,
+  "RequireShiftToDock": true,
+  "ScreenshotKey": 44,
+  "SelectedThemePreset": "Default",
+  "ShaderBlockNextKey": 34,
+  "ShaderBlockPrevKey": 33,
+  "ShowPerformanceOverlay": false,
+  "ShowSettingInformation": true,
+  "SkipClearCacheConfirmation": true,
+  "SkipCompilationKey": 27,
+  "SkipConstraintWarning": false,
+  "SmartClearShaderCacheDefault": false,
+  "ToggleKey": 35,
+  "UseResolutionFont": true
+ },
+ "OpenShadersSettingsRevision": "2",
+ "Performance Overlay": {
+  "BackgroundOpacity": 0.5,
+  "FrameHistorySize": 600,
+  "Position": [
+   10.0,
+   10.0
+  ],
+  "PositionSet": false,
+  "ShowBorder": true,
+  "ShowCSPasses": true,
+  "ShowDrawCalls": true,
+  "ShowFPS": true,
+  "ShowPostFGFrameTimeGraph": true,
+  "ShowPreFGFrameTimeGraph": true,
+  "ShowRenderTargets": false,
+  "ShowVRAM": true,
+  "TextSize": 1.0,
+  "UpdateInterval": 0.5
+ },
+ "Physical Leaves": {
+  "ContinuousFall": true
+ },
+ "Physical Snow": {
+  "MaximumParticles": 524288,
+  "MaximumSize": 0.38999998569488525,
+  "MinimumSize": 0.25,
+  "SnowAccumulation": {
+   "SimulationSpeed": 4.0
+  }
+ },
+ "Post Processing": {
+  "Depth of Field": {
+   "enabled": false
+  },
+  "cinematic_camera": {
+   "Enabled": true
+  }
+ },
+ "Presets": {
+  "activePackId": "legacy:effects11",
+  "baseSettingsCustomizations": {
+   "active": {
+    "Advanced Skin": {},
+    "Atmosphere and Fog": {},
+    "Atmospheric Optics": {},
+    "CS Editor": {},
+    "CS Utility": {},
+    "Cloud Relight": {},
+    "Cloud Shadows": {},
+    "DX12": {},
+    "Detail Maps": {},
+    "Developer Tools": {},
+    "Disable at Boot": {
+     "VolumetricLighting": false
+    },
+    "Dynamic Cubemaps": {},
+    "Exponential Height Fog": {},
+    "Extended Horizon": {},
+    "Extended Materials": {},
+    "Extended Translucency": {},
+    "Foliage Lighting": {},
+    "Fur Shells": {},
+    "Grass Collision": {},
+    "Grass Lighting": {},
+    "Grass Optimizations": {},
+    "HDR Display": {},
+    "Hair Specular": {},
+    "Image Based Lighting": {},
+    "Interior Sun": {
+     "GlobalDirectionalIntensity": 1.0,
+     "WindowGlowMultiplier": 2.5
+    },
+    "LOD Blending": {},
+    "LOD Shadows": {},
+    "Light Limit Fix": {},
+    "Linear Lighting": {},
+    "Performance Overlay": {},
+    "Physical Blood": {},
+    "Physical Leaves": {},
+    "Physical Sky": {},
+    "Physical Snow": {},
+    "Post Processing": {},
+    "Procedural Aurora": {},
+    "Procedural Sun": {},
+    "Real Rain": {},
+    "Reverse Z-Buffer": {},
+    "Screen Space GI": {},
+    "Screen Space Physical Particles": {},
+    "Screen Space Shadows": {},
+    "Screenshot": {},
+    "Sky Sync": {},
+    "Skylighting": {},
+    "Snow Cover": {},
+    "Snow Deformation": {},
+    "Subsurface Scattering": {},
+    "Terrain Blending": {},
+    "Terrain Helper": {},
+    "Terrain Shadows": {},
+    "Terrain Variation": {},
+    "Tree Wind": {},
+    "True PBR": {},
+    "Upscaling": {},
+    "VR": {},
+    "Vanilla Fresnel": {},
+    "Volumetric Lighting": {
+     "InteriorCustomSize": {
+      "Depth": 400
+     },
+     "InteriorQuality": 3
+    },
+    "Volumetric Shadows": {},
+    "Water Effects": {},
+    "Weather Picker": {},
+    "Wetness Effects": {},
+    "Wind": {}
+   },
+   "edits": {},
+   "sources": {
+    "/Atmosphere and Fog/depthDistribution": {
+     "Default Physical Sky": 8.0,
+     "Default Post Processing": 8.0
+    },
+    "/Atmosphere and Fog/distantPixelSize": {
+     "Default Physical Sky": 32,
+     "Default Post Processing": 32
+    },
+    "/Atmosphere and Fog/distantSlices": {
+     "Default Physical Sky": 64,
+     "Default Post Processing": 64
+    },
+    "/Atmosphere and Fog/enabled": {
+     "Default Physical Sky": 1,
+     "Default Post Processing": 1
+    },
+    "/Atmosphere and Fog/historyMissSamples": {
+     "Default Physical Sky": 4,
+     "Default Post Processing": 4
+    },
+    "/Atmosphere and Fog/historyWeight": {
+     "Default Physical Sky": 0.9599999785423279,
+     "Default Post Processing": 0.9599999785423279
+    },
+    "/Atmosphere and Fog/localRange": {
+     "Default Physical Sky": 60000.0,
+     "Default Post Processing": 60000.0
+    },
+    "/Atmosphere and Fog/lookupJitter": {
+     "Default Physical Sky": 1.0,
+     "Default Post Processing": 1.0
+    },
+    "/Atmosphere and Fog/middlePixelSize": {
+     "Default Physical Sky": 64,
+     "Default Post Processing": 64
+    },
+    "/Atmosphere and Fog/middleSlices": {
+     "Default Physical Sky": 32,
+     "Default Post Processing": 32
+    },
+    "/Atmosphere and Fog/nearPixelSize": {
+     "Default Physical Sky": 16,
+     "Default Post Processing": 16
+    },
+    "/Atmosphere and Fog/nearRange": {
+     "Default Physical Sky": 8000.0,
+     "Default Post Processing": 8000.0
+    },
+    "/Atmosphere and Fog/nearSlices": {
+     "Default Physical Sky": 64,
+     "Default Post Processing": 64
+    },
+    "/Atmosphere and Fog/sampleJitter": {
+     "Default Physical Sky": 0.0,
+     "Default Post Processing": 0.0
+    },
+    "/Atmosphere and Fog/shadowBias": {
+     "Default Physical Sky": 0.0020000000949949026,
+     "Default Post Processing": 0.0020000000949949026
+    },
+    "/CS Utility/effectBrightness": {
+     "Default Physical Sky": 0.75,
+     "Default Post Processing": 0.75
+    },
+    "/CS Utility/skyStaticBrightness": {
+     "Default Physical Sky": 0.5,
+     "Default Post Processing": 0.5
+    },
+    "/CS Utility/useAmbientEffectLighting": {
+     "Default Physical Sky": true,
+     "Default Post Processing": true
+    },
+    "/Cloud Shadows/Opacity": {
+     "Default Post Processing": 0.800000011920929
+    },
+    "/Disable at Boot/CloudShadows": {
+     "Default Post Processing": false
+    },
+    "/Disable at Boot/ExponentialHeightFog": {
+     "Default Physical Sky": false,
+     "Default Post Processing": false
+    },
+    "/Disable at Boot/ImageBasedLighting": {
+     "Default Physical Sky": false,
+     "Default Post Processing": false
+    },
+    "/Disable at Boot/LinearLighting": {
+     "Default Physical Sky": false,
+     "Default Post Processing": false
+    },
+    "/Disable at Boot/PhysicalSky": {
+     "Default Physical Sky": false
+    },
+    "/Disable at Boot/PostProcessing": {
+     "Default Physical Sky": false,
+     "Default Post Processing": false
+    },
+    "/Disable at Boot/ProceduralSun": {
+     "Default Post Processing": false
+    },
+    "/Disable at Boot/RealRain": {
+     "Default Physical Sky": false,
+     "Default Post Processing": false
+    },
+    "/Disable at Boot/SkySync": {
+     "Default Physical Sky": false,
+     "Default Post Processing": false
+    },
+    "/Disable at Boot/Skylighting": {
+     "Default Physical Sky": false,
+     "Default Post Processing": false
+    },
+    "/Disable at Boot/VolumetricLighting": {
+     "Default Physical Sky": false,
+     "Default Post Processing": false,
+     "Dynamic Window Shadows": false
+    },
+    "/Exponential Height Fog/cubemapMipLevel": {
+     "Default Physical Sky": 8.0,
+     "Default Post Processing": 8.0
+    },
+    "/Exponential Height Fog/directionalInscatteringAnisotropy": {
+     "Default Physical Sky": 0.20000000298023224,
+     "Default Post Processing": 0.20000000298023224
+    },
+    "/Exponential Height Fog/directionalInscatteringMultiplier": {
+     "Default Physical Sky": 1.0,
+     "Default Post Processing": 1.0
+    },
+    "/Exponential Height Fog/disableVanillaFog": {
+     "Default Physical Sky": 1,
+     "Default Post Processing": 1
+    },
+    "/Exponential Height Fog/enabled": {
+     "Default Physical Sky": 1,
+     "Default Post Processing": 1
+    },
+    "/Exponential Height Fog/fogDensity": {
+     "Default Physical Sky": 0.004999999888241291,
+     "Default Post Processing": 0.004999999888241291
+    },
+    "/Exponential Height Fog/fogDensity2": {
+     "Default Physical Sky": 0.0,
+     "Default Post Processing": 0.0
+    },
+    "/Exponential Height Fog/fogHeight": {
+     "Default Physical Sky": 0.0,
+     "Default Post Processing": 0.0
+    },
+    "/Exponential Height Fog/fogHeight2": {
+     "Default Physical Sky": 0.0,
+     "Default Post Processing": 0.0
+    },
+    "/Exponential Height Fog/fogHeightFalloff": {
+     "Default Physical Sky": 0.20000000298023224,
+     "Default Post Processing": 0.20000000298023224
+    },
+    "/Exponential Height Fog/fogHeightFalloff2": {
+     "Default Physical Sky": 0.20000000298023224,
+     "Default Post Processing": 0.20000000298023224
+    },
+    "/Exponential Height Fog/fogInscatteringColor": {
+     "Default Physical Sky": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "Default Post Processing": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    },
+    "/Exponential Height Fog/inscatteringTint": {
+     "Default Physical Sky": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "Default Post Processing": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ]
+    },
+    "/Exponential Height Fog/originalFogColorAmount": {
+     "Default Physical Sky": 0.0,
+     "Default Post Processing": 0.0
+    },
+    "/Exponential Height Fog/originalFogColorOverride": {
+     "Default Physical Sky": [
+      1.0,
+      1.0,
+      1.0,
+      0.0
+     ],
+     "Default Post Processing": [
+      1.0,
+      1.0,
+      1.0,
+      0.0
+     ]
+    },
+    "/Exponential Height Fog/respectVanillaFogFade": {
+     "Default Physical Sky": 0,
+     "Default Post Processing": 0
+    },
+    "/Exponential Height Fog/startDistance": {
+     "Default Physical Sky": 0.0,
+     "Default Post Processing": 0.0
+    },
+    "/Exponential Height Fog/sunlightAttenuationAmount": {
+     "Default Physical Sky": 1.0,
+     "Default Post Processing": 1.0
+    },
+    "/Exponential Height Fog/useDynamicCubemaps": {
+     "Default Physical Sky": 1,
+     "Default Post Processing": 1
+    },
+    "/Exponential Height Fog/useSkyIBL": {
+     "Default Physical Sky": 1,
+     "Default Post Processing": 1
+    },
+    "/Exponential Height Fog/useVanillaFogSettings": {
+     "Default Physical Sky": 0,
+     "Default Post Processing": 0
+    },
+    "/Exponential Height Fog/volumetricDirectionalScatteringIntensity": {
+     "Default Physical Sky": 1.0,
+     "Default Post Processing": 1.0
+    },
+    "/Exponential Height Fog/volumetricFogAlbedo": {
+     "Default Physical Sky": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "Default Post Processing": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ]
+    },
+    "/Exponential Height Fog/volumetricFogEmissive": {
+     "Default Physical Sky": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "Default Post Processing": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "/Exponential Height Fog/volumetricFogEnabled": {
+     "Default Physical Sky": 1,
+     "Default Post Processing": 1
+    },
+    "/Exponential Height Fog/volumetricFogExtinctionScale": {
+     "Default Physical Sky": 1.0,
+     "Default Post Processing": 1.0
+    },
+    "/Exponential Height Fog/volumetricFogNearFadeInDistance": {
+     "Default Physical Sky": 1000.0,
+     "Default Post Processing": 1000.0
+    },
+    "/Exponential Height Fog/volumetricFogNoiseScale": {
+     "Default Physical Sky": 0.0,
+     "Default Post Processing": 0.0
+    },
+    "/Exponential Height Fog/volumetricFogNoiseThreshold": {
+     "Default Physical Sky": 0.5,
+     "Default Post Processing": 0.5
+    },
+    "/Exponential Height Fog/volumetricFogNoiseVelocity": {
+     "Default Physical Sky": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "Default Post Processing": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "/Exponential Height Fog/volumetricFogScatteringDistribution": {
+     "Default Physical Sky": 0.20000000298023224,
+     "Default Post Processing": 0.20000000298023224
+    },
+    "/Exponential Height Fog/volumetricFogStartDistance": {
+     "Default Physical Sky": 0.0,
+     "Default Post Processing": 0.0
+    },
+    "/Exponential Height Fog/volumetricLocalLightScatteringIntensity": {
+     "Default Physical Sky": 1.0,
+     "Default Post Processing": 1.0
+    },
+    "/Exponential Height Fog/volumetricSkyLightingIntensity": {
+     "Default Physical Sky": 1.0,
+     "Default Post Processing": 1.0
+    },
+    "/Image Based Lighting/DALCAmount": {
+     "Default Physical Sky": 1.0,
+     "Default Post Processing": 1.0
+    },
+    "/Image Based Lighting/DALCMode": {
+     "Default Physical Sky": 3,
+     "Default Post Processing": 3
+    },
+    "/Image Based Lighting/DisableInLoadingScreen": {
+     "Default Physical Sky": true,
+     "Default Post Processing": true
+    },
+    "/Image Based Lighting/DisableInWorldMap": {
+     "Default Physical Sky": true,
+     "Default Post Processing": true
+    },
+    "/Image Based Lighting/EnableIBL": {
+     "Default Physical Sky": 1,
+     "Default Post Processing": 1
+    },
+    "/Image Based Lighting/EnableReflectionFallback": {
+     "Default Physical Sky": 1,
+     "Default Post Processing": 1
+    },
+    "/Image Based Lighting/EnvIBLSaturation": {
+     "Default Physical Sky": 1.0,
+     "Default Post Processing": 1.0
+    },
+    "/Image Based Lighting/EnvIBLScale": {
+     "Default Physical Sky": 1.0,
+     "Default Post Processing": 1.0
+    },
+    "/Image Based Lighting/FogAmount": {
+     "Default Physical Sky": 0.0,
+     "Default Post Processing": 0.0
+    },
+    "/Image Based Lighting/PreserveFogLuminance": {
+     "Default Physical Sky": 0,
+     "Default Post Processing": 0
+    },
+    "/Image Based Lighting/ReflectionFallbackDistance": {
+     "Default Physical Sky": 4096.0,
+     "Default Post Processing": 4096.0
+    },
+    "/Image Based Lighting/SkyIBLSaturation": {
+     "Default Physical Sky": 1.0,
+     "Default Post Processing": 1.0
+    },
+    "/Image Based Lighting/SkyIBLScale": {
+     "Default Physical Sky": 1.0,
+     "Default Post Processing": 1.0
+    },
+    "/Image Based Lighting/UseStaticIBL": {
+     "Default Physical Sky": 1,
+     "Default Post Processing": 1
+    },
+    "/Interior Sun/GlobalDirectionalIntensity": {
+     "Dynamic Window Shadows": 1.0
+    },
+    "/Interior Sun/WindowGlowMultiplier": {
+     "Dynamic Window Shadows": 2.5
+    },
+    "/Linear Lighting/enableACEScg": {
+     "Default Physical Sky": 0,
+     "Default Post Processing": 0
+    },
+    "/Linear Lighting/enableLinearLighting": {
+     "Default Physical Sky": 1,
+     "Default Post Processing": 1
+    },
+    "/Physical Sky/aerosolAbsorption": {
+     "Default Physical Sky": [
+      0.6615324020385742,
+      0.7338919639587402,
+      0.806682825088501
+     ]
+    },
+    "/Physical Sky/aerosolFalloff": {
+     "Default Physical Sky": 0.8333333134651184
+    },
+    "/Physical Sky/aerosolHumidity": {
+     "Default Physical Sky": 20.0
+    },
+    "/Physical Sky/aerosolLoading": {
+     "Default Physical Sky": 1.0
+    },
+    "/Physical Sky/aerosolPhaseG": {
+     "Default Physical Sky": 0.5920916199684143
+    },
+    "/Physical Sky/aerosolScatter": {
+     "Default Physical Sky": [
+      9.781353950500488,
+      13.253780364990234,
+      17.75579833984375
+     ]
+    },
+    "/Physical Sky/aerosolType": {
+     "Default Physical Sky": 1
+    },
+    "/Physical Sky/apLumMix": {
+     "Default Physical Sky": 1.0
+    },
+    "/Physical Sky/apTrMix": {
+     "Default Physical Sky": 1.0
+    },
+    "/Physical Sky/atmosphereRadius": {
+     "Default Physical Sky": 6420.0
+    },
+    "/Physical Sky/cloudAmbientSHOnly": {
+     "Default Physical Sky": true
+    },
+    "/Physical Sky/cloudBlurRadius": {
+     "Default Physical Sky": 2
+    },
+    "/Physical Sky/cloudCascadeShadows": {
+     "Default Physical Sky": true
+    },
+    "/Physical Sky/cloudFastReconstruction": {
+     "Default Physical Sky": false
+    },
+    "/Physical Sky/cloudHalfResTrace": {
+     "Default Physical Sky": false
+    },
+    "/Physical Sky/cloudLayer/cirrus/altitude": {
+     "Default Physical Sky": 8000.0
+    },
+    "/Physical Sky/cloudLayer/cirrus/densityScale": {
+     "Default Physical Sky": 1.0
+    },
+    "/Physical Sky/cloudLayer/cirrus/enabled": {
+     "Default Physical Sky": true
+    },
+    "/Physical Sky/cloudLayer/cirrus/uvSize": {
+     "Default Physical Sky": 4.0
+    },
+    "/Physical Sky/cloudLayer/cirrus/weather/states": {
+     "Default Physical Sky": [
+      {
+       "value": {
+        "layers": [
+         {
+          "frequency": 1.0,
+          "noise": 1,
+          "offset": [
+           0.0,
+           0.0
+          ],
+          "range": [
+           -0.699999988079071,
+           0.699999988079071,
+           0.0,
+           0.6000000238418579
+          ]
+         },
+         {
+          "frequency": 1.0,
+          "noise": 2,
+          "offset": [
+           0.0,
+           0.0
+          ],
+          "range": [
+           -1.0,
+           1.0,
+           0.0,
+           0.0
+          ]
+         }
+        ],
+        "localBlendMode": 0,
+        "localMap": "",
+        "localWeight": 0.0,
+        "localWindScale": 1.0
+       },
+       "weight": 1.0
+      }
+     ]
+    },
+    "/Physical Sky/cloudLayer/lighting/ambientStrength": {
+     "Default Physical Sky": 1.0
+    },
+    "/Physical Sky/cloudLayer/lighting/brightness": {
+     "Default Physical Sky": 1.0
+    },
+    "/Physical Sky/cloudLayer/lighting/cirrusLightThickness": {
+     "Default Physical Sky": 200.0
+    },
+    "/Physical Sky/cloudLayer/lighting/dropletDiameter": {
+     "Default Physical Sky": 20.0
+    },
+    "/Physical Sky/cloudLayer/lighting/msAlbedo": {
+     "Default Physical Sky": 0.9990000128746033
+    },
+    "/Physical Sky/cloudLayer/lighting/msBoundaryWidth": {
+     "Default Physical Sky": 100.0
+    },
+    "/Physical Sky/cloudLayer/lighting/msStrength": {
+     "Default Physical Sky": 1.0
+    },
+    "/Physical Sky/cloudLayer/lighting/phaseBackwardG": {
+     "Default Physical Sky": -0.30000001192092896
+    },
+    "/Physical Sky/cloudLayer/lighting/phaseForwardG": {
+     "Default Physical Sky": 0.8500000238418579
+    },
+    "/Physical Sky/cloudLayer/lighting/scatterDensityPower": {
+     "Default Physical Sky": 1.0
+    },
+    "/Physical Sky/cloudLayer/lighting/scatterDensityThreshold": {
+     "Default Physical Sky": 0.0010000000474974513
+    },
+    "/Physical Sky/cloudLayer/lighting/sunExtinction": {
+     "Default Physical Sky": 1.0
+    },
+    "/Physical Sky/cloudLayer/lighting/viewExtinction": {
+     "Default Physical Sky": 1.0
+    },
+    "/Physical Sky/cloudLayer/low/bottomSoftness": {
+     "Default Physical Sky": 0.6499999761581421
+    },
+    "/Physical Sky/cloudLayer/low/bottomSoftnessHeight": {
+     "Default Physical Sky": 0.6800000071525574
+    },
+    "/Physical Sky/cloudLayer/low/bottomSpreadHeight": {
+     "Default Physical Sky": 0.30000001192092896
+    },
+    "/Physical Sky/cloudLayer/low/bottomSpreadScale": {
+     "Default Physical Sky": 0.75
+    },
+    "/Physical Sky/cloudLayer/low/curvatureRadius": {
+     "Default Physical Sky": 1000.0
+    },
+    "/Physical Sky/cloudLayer/low/densityScale": {
+     "Default Physical Sky": 0.75
+    },
+    "/Physical Sky/cloudLayer/low/ndfAltitudeOffset": {
+     "Default Physical Sky": 256.0
+    },
+    "/Physical Sky/cloudLayer/low/ndfAltitudeScale": {
+     "Default Physical Sky": 1792.0
+    },
+    "/Physical Sky/cloudLayer/low/ndfScale": {
+     "Default Physical Sky": [
+      16.0,
+      16.0
+     ]
+    },
+    "/Physical Sky/cloudLayer/low/topExpansionScale": {
+     "Default Physical Sky": 0.0
+    },
+    "/Physical Sky/cloudLayer/middle/altitude": {
+     "Default Physical Sky": 3500.0
+    },
+    "/Physical Sky/cloudLayer/middle/bands/coverage": {
+     "Default Physical Sky": 0.0
+    },
+    "/Physical Sky/cloudLayer/middle/bands/direction": {
+     "Default Physical Sky": 0.0
+    },
+    "/Physical Sky/cloudLayer/middle/bands/displacement": {
+     "Default Physical Sky": 0.0
+    },
+    "/Physical Sky/cloudLayer/middle/bands/thickness": {
+     "Default Physical Sky": 0.0
+    },
+    "/Physical Sky/cloudLayer/middle/bands/warp": {
+     "Default Physical Sky": 0.25
+    },
+    "/Physical Sky/cloudLayer/middle/bands/wavelength": {
+     "Default Physical Sky": 2000.0
+    },
+    "/Physical Sky/cloudLayer/middle/cellFrequency": {
+     "Default Physical Sky": 2.0
+    },
+    "/Physical Sky/cloudLayer/middle/cellStrength": {
+     "Default Physical Sky": 0.8999999761581421
+    },
+    "/Physical Sky/cloudLayer/middle/densityScale": {
+     "Default Physical Sky": 0.019999999552965164
+    },
+    "/Physical Sky/cloudLayer/middle/detailMode": {
+     "Default Physical Sky": 1
+    },
+    "/Physical Sky/cloudLayer/middle/detailScale": {
+     "Default Physical Sky": 256.0
+    },
+    "/Physical Sky/cloudLayer/middle/edgeSoftness": {
+     "Default Physical Sky": 0.10000000149011612
+    },
+    "/Physical Sky/cloudLayer/middle/enabled": {
+     "Default Physical Sky": true
+    },
+    "/Physical Sky/cloudLayer/middle/heightPower": {
+     "Default Physical Sky": 1.0
+    },
+    "/Physical Sky/cloudLayer/middle/stratusCellStrength": {
+     "Default Physical Sky": 0.10000000149011612
+    },
+    "/Physical Sky/cloudLayer/middle/thickness": {
+     "Default Physical Sky": 800.0
+    },
+    "/Physical Sky/cloudLayer/middle/uvSize": {
+     "Default Physical Sky": 1.0
+    },
+    "/Physical Sky/cloudLayer/middle/warpStrength": {
+     "Default Physical Sky": 0.10000000149011612
+    },
+    "/Physical Sky/cloudLayer/middle/weather/states": {
+     "Default Physical Sky": [
+      {
+       "value": {
+        "coverageGain": {
+         "frequency": 1.0,
+         "noise": 2,
+         "offset": [
+          0.0,
+          0.0
+         ],
+         "range": [
+          -1.0,
+          1.0,
+          0.0,
+          0.0
+         ]
+        },
+        "layers": [
+         {
+          "frequency": 1.0,
+          "noise": 1,
+          "offset": [
+           0.0,
+           0.0
+          ],
+          "range": [
+           -0.699999988079071,
+           0.699999988079071,
+           0.0,
+           0.0
+          ]
+         },
+         {
+          "frequency": 1.0,
+          "noise": 2,
+          "offset": [
+           0.0,
+           0.0
+          ],
+          "range": [
+           -1.0,
+           1.0,
+           0.6499999761581421,
+           0.6499999761581421
+          ]
+         }
+        ],
+        "localBlendMode": 0,
+        "localMap": "",
+        "localWeight": 0.0,
+        "localWindScale": 1.0,
+        "secondaryCoverage": {
+         "frequency": 1.0,
+         "noise": 3,
+         "offset": [
+          0.0,
+          0.0
+         ],
+         "range": [
+          -1.0,
+          1.0,
+          0.0,
+          0.0
+         ]
+        },
+        "thicknessVariation": {
+         "frequency": 1.0,
+         "noise": 0,
+         "offset": [
+          0.0,
+          0.0
+         ],
+         "range": [
+          -1.0,
+          1.0,
+          0.0,
+          0.0
+         ]
+        }
+       },
+       "weight": 1.0
+      }
+     ]
+    },
+    "/Physical Sky/cloudLayer/wind/development": {
+     "Default Physical Sky": 0.25
+    },
+    "/Physical Sky/cloudLayer/wind/disturbance": {
+     "Default Physical Sky": 0.20000000298023224
+    },
+    "/Physical Sky/cloudLayer/wind/highVelocity": {
+     "Default Physical Sky": [
+      10.0,
+      0.0
+     ]
+    },
+    "/Physical Sky/cloudLayer/wind/lowVelocity": {
+     "Default Physical Sky": [
+      5.0,
+      0.0
+     ]
+    },
+    "/Physical Sky/cloudMap/localCloud/states": {
+     "Default Physical Sky": []
+    },
+    "/Physical Sky/cloudMap/localTexelSize": {
+     "Default Physical Sky": 32.0
+    },
+    "/Physical Sky/cloudMap/procedural/local/heightPath": {
+     "Default Physical Sky": ""
+    },
+    "/Physical Sky/cloudMap/procedural/local/modelingPath": {
+     "Default Physical Sky": ""
+    },
+    "/Physical Sky/cloudMap/procedural/localMaskPath": {
+     "Default Physical Sky": ""
+    },
+    "/Physical Sky/cloudMap/procedural/noise": {
+     "Default Physical Sky": [
+      {
+       "parameters": {
+        "bias": 0.0,
+        "contrast": 1.0,
+        "frequency": 4,
+        "lacunarity": 2,
+        "octaves": 4,
+        "persistence": 0.5,
+        "repetitions": 1,
+        "responseExponent": 1.0,
+        "seed": 1337,
+        "type": 0
+       },
+       "texturePath": ""
+      },
+      {
+       "parameters": {
+        "bias": -0.019999999552965164,
+        "contrast": 1.600000023841858,
+        "frequency": 4,
+        "lacunarity": 2,
+        "octaves": 6,
+        "persistence": 0.6000000238418579,
+        "repetitions": 2,
+        "responseExponent": 1.7999999523162842,
+        "seed": 1337,
+        "type": 1
+       },
+       "texturePath": ""
+      },
+      {
+       "parameters": {
+        "bias": 0.0,
+        "contrast": 1.0,
+        "frequency": 32,
+        "lacunarity": 2,
+        "octaves": 4,
+        "persistence": 0.5,
+        "repetitions": 1,
+        "responseExponent": 1.0,
+        "seed": 1337,
+        "type": 1
+       },
+       "texturePath": ""
+      },
+      {
+       "parameters": {
+        "bias": -0.05000000074505806,
+        "contrast": 1.100000023841858,
+        "frequency": 12,
+        "lacunarity": 2,
+        "octaves": 4,
+        "persistence": 0.5,
+        "repetitions": 1,
+        "responseExponent": 2.0,
+        "seed": 1337,
+        "type": 2
+       },
+       "texturePath": ""
+      }
+     ]
+    },
+    "/Physical Sky/cloudMap/procedural/parameters/baseHeight": {
+     "Default Physical Sky": [
+      0.20000000298023224,
+      0.6000000238418579
+     ]
+    },
+    "/Physical Sky/cloudMap/procedural/parameters/bottomTypeExponent": {
+     "Default Physical Sky": 1.0
+    },
+    "/Physical Sky/cloudMap/procedural/parameters/bottomTypeRange": {
+     "Default Physical Sky": [
+      -0.4000000059604645,
+      0.5,
+      0.0,
+      0.10000000149011612
+     ]
+    },
+    "/Physical Sky/cloudMap/procedural/parameters/coverageGain/exponent": {
+     "Default Physical Sky": 1.0
+    },
+    "/Physical Sky/cloudMap/procedural/parameters/coverageGain/frequency": {
+     "Default Physical Sky": 1.0
+    },
+    "/Physical Sky/cloudMap/procedural/parameters/coverageGain/noise": {
+     "Default Physical Sky": 2
+    },
+    "/Physical Sky/cloudMap/procedural/parameters/coverageGain/offset": {
+     "Default Physical Sky": [
+      0.0,
+      0.0
+     ]
+    },
+    "/Physical Sky/cloudMap/procedural/parameters/coverageGain/range": {
+     "Default Physical Sky": [
+      -1.0,
+      1.0,
+      1.0,
+      1.0
+     ]
+    },
+    "/Physical Sky/cloudMap/procedural/parameters/heightAuxiliaryRange": {
+     "Default Physical Sky": [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ]
+    },
+    "/Physical Sky/cloudMap/procedural/parameters/heightFromCoverage": {
+     "Default Physical Sky": 0
+    },
+    "/Physical Sky/cloudMap/procedural/parameters/heightVariation/exponent": {
+     "Default Physical Sky": 1.0
+    },
+    "/Physical Sky/cloudMap/procedural/parameters/heightVariation/frequency": {
+     "Default Physical Sky": 1.0
+    },
+    "/Physical Sky/cloudMap/procedural/parameters/heightVariation/noise": {
+     "Default Physical Sky": 2
+    },
+    "/Physical Sky/cloudMap/procedural/parameters/heightVariation/offset": {
+     "Default Physical Sky": [
+      0.0,
+      0.0
+     ]
+    },
+    "/Physical Sky/cloudMap/procedural/parameters/heightVariation/range": {
+     "Default Physical Sky": [
+      0.0,
+      1.0,
+      0.0,
+      0.019999999552965164
+     ]
+    },
+    "/Physical Sky/cloudMap/procedural/parameters/localBlendMode": {
+     "Default Physical Sky": 0
+    },
+    "/Physical Sky/cloudMap/procedural/parameters/localHeightWeight": {
+     "Default Physical Sky": 1.0
+    },
+    "/Physical Sky/cloudMap/procedural/parameters/localModelingWeight": {
+     "Default Physical Sky": 1.0
+    },
+    "/Physical Sky/cloudMap/procedural/parameters/localWindScale": {
+     "Default Physical Sky": 1.0
+    },
+    "/Physical Sky/cloudMap/procedural/parameters/modeling/exponent": {
+     "Default Physical Sky": 1.600000023841858
+    },
+    "/Physical Sky/cloudMap/procedural/parameters/modeling/frequency": {
+     "Default Physical Sky": 1.0
+    },
+    "/Physical Sky/cloudMap/procedural/parameters/modeling/noise": {
+     "Default Physical Sky": 2
+    },
+    "/Physical Sky/cloudMap/procedural/parameters/modeling/offset": {
+     "Default Physical Sky": [
+      0.0,
+      0.0
+     ]
+    },
+    "/Physical Sky/cloudMap/procedural/parameters/modeling/range": {
+     "Default Physical Sky": [
+      -0.25999999046325684,
+      0.7699999809265137,
+      0.0,
+      0.4000000059604645
+     ]
+    },
+    "/Physical Sky/cloudMap/procedural/parameters/modelingGain/exponent": {
+     "Default Physical Sky": 1.0
+    },
+    "/Physical Sky/cloudMap/procedural/parameters/modelingGain/frequency": {
+     "Default Physical Sky": 1.0
+    },
+    "/Physical Sky/cloudMap/procedural/parameters/modelingGain/noise": {
+     "Default Physical Sky": 2
+    },
+    "/Physical Sky/cloudMap/procedural/parameters/modelingGain/offset": {
+     "Default Physical Sky": [
+      0.0,
+      0.0
+     ]
+    },
+    "/Physical Sky/cloudMap/procedural/parameters/modelingGain/range": {
+     "Default Physical Sky": [
+      -1.0,
+      1.0,
+      1.0,
+      1.0
+     ]
+    },
+    "/Physical Sky/cloudMap/procedural/parameters/primary/exponent": {
+     "Default Physical Sky": 1.399999976158142
+    },
+    "/Physical Sky/cloudMap/procedural/parameters/primary/frequency": {
+     "Default Physical Sky": 1.0
+    },
+    "/Physical Sky/cloudMap/procedural/parameters/primary/noise": {
+     "Default Physical Sky": 3
+    },
+    "/Physical Sky/cloudMap/procedural/parameters/primary/offset": {
+     "Default Physical Sky": [
+      0.0,
+      0.0
+     ]
+    },
+    "/Physical Sky/cloudMap/procedural/parameters/primary/range": {
+     "Default Physical Sky": [
+      0.3199999928474426,
+      0.5199999809265137,
+      0.0,
+      0.699999988079071
+     ]
+    },
+    "/Physical Sky/cloudMap/procedural/parameters/secondary/exponent": {
+     "Default Physical Sky": 1.0
+    },
+    "/Physical Sky/cloudMap/procedural/parameters/secondary/frequency": {
+     "Default Physical Sky": 1.0
+    },
+    "/Physical Sky/cloudMap/procedural/parameters/secondary/noise": {
+     "Default Physical Sky": 1
+    },
+    "/Physical Sky/cloudMap/procedural/parameters/secondary/offset": {
+     "Default Physical Sky": [
+      0.0,
+      0.0
+     ]
+    },
+    "/Physical Sky/cloudMap/procedural/parameters/secondary/range": {
+     "Default Physical Sky": [
+      -0.20000000298023224,
+      0.800000011920929,
+      0.0,
+      0.4000000059604645
+     ]
+    },
+    "/Physical Sky/cloudMap/procedural/parameters/windOffset": {
+     "Default Physical Sky": [
+      0.0,
+      0.0
+     ]
+    },
+    "/Physical Sky/cloudMap/texture/heightPath": {
+     "Default Physical Sky": ""
+    },
+    "/Physical Sky/cloudMap/texture/modelingPath": {
+     "Default Physical Sky": ""
+    },
+    "/Physical Sky/cloudMap/type": {
+     "Default Physical Sky": 1
+    },
+    "/Physical Sky/cloudMap/version": {
+     "Default Physical Sky": 3
+    },
+    "/Physical Sky/cloudNoise/procedural": {
+     "Default Physical Sky": true
+    },
+    "/Physical Sky/cloudNoise/seed": {
+     "Default Physical Sky": 1337
+    },
+    "/Physical Sky/cloudNoise/shape": {
+     "Default Physical Sky": [
+      {
+       "bias": 0.13300000131130219,
+       "contrast": 0.9599999785423279,
+       "exponent": 3.489000082015991,
+       "frequency": 3,
+       "octaves": 5,
+       "perlinMix": 1.0,
+       "persistence": 0.625
+      },
+      {
+       "bias": 0.31700000166893005,
+       "contrast": 1.628000020980835,
+       "exponent": 1.1640000343322754,
+       "frequency": 3,
+       "octaves": 4,
+       "perlinMix": 0.0,
+       "persistence": 0.5
+      },
+      {
+       "bias": 0.11500000208616257,
+       "contrast": 1.2619999647140503,
+       "exponent": 0.9959999918937683,
+       "frequency": 4,
+       "octaves": 4,
+       "perlinMix": 0.0,
+       "persistence": 0.5
+      },
+      {
+       "bias": 0.22599999606609344,
+       "contrast": 1.4630000591278076,
+       "exponent": 1.031000018119812,
+       "frequency": 9,
+       "octaves": 4,
+       "perlinMix": 0.0,
+       "persistence": 0.6000000238418579
+      }
+     ]
+    },
+    "/Physical Sky/cloudNoise/skipShapeNoise": {
+     "Default Physical Sky": false
+    },
+    "/Physical Sky/cloudNoise/useVoxelNoise": {
+     "Default Physical Sky": false
+    },
+    "/Physical Sky/cloudNoise/warp": {
+     "Default Physical Sky": [
+      {
+       "bias": 0.17599999904632568,
+       "contrast": 1.5160000324249268,
+       "exponent": 2.4170000553131104,
+       "frequency": 4,
+       "octaves": 4,
+       "perlinMix": 0.0,
+       "persistence": 0.6499999761581421
+      },
+      {
+       "bias": 0.8169999718666077,
+       "contrast": 2.7079999446868896,
+       "exponent": 2.368000030517578,
+       "frequency": 3,
+       "octaves": 4,
+       "perlinMix": 0.0,
+       "persistence": 1.0
+      }
+     ]
+    },
+    "/Physical Sky/cloudNoise/warpCorrelation": {
+     "Default Physical Sky": -0.3499999940395355
+    },
+    "/Physical Sky/cloudOriginalMix": {
+     "Default Physical Sky": 0.5
+    },
+    "/Physical Sky/cloudRelightMix": {
+     "Default Physical Sky": 1.0
+    },
+    "/Physical Sky/cloudShadowRemapRange": {
+     "Default Physical Sky": [
+      0.0,
+      1.0
+     ]
+    },
+    "/Physical Sky/enableAllExteriorCells": {
+     "Default Physical Sky": false
+    },
+    "/Physical Sky/enableVanillaClouds": {
+     "Default Physical Sky": false
+    },
+    "/Physical Sky/enableVolumetricClouds": {
+     "Default Physical Sky": true
+    },
+    "/Physical Sky/enabled": {
+     "Default Physical Sky": true,
+     "Default Post Processing": false
+    },
+    "/Physical Sky/fallbackZBottom": {
+     "Default Physical Sky": 0.0
+    },
+    "/Physical Sky/forceEnableAllInteriorCells": {
+     "Default Physical Sky": false
+    },
+    "/Physical Sky/groundAlbedo": {
+     "Default Physical Sky": [
+      0.20000000298023224,
+      0.20000000298023224,
+      0.20000000298023224
+     ]
+    },
+    "/Physical Sky/halfResApShadow": {
+     "Default Physical Sky": false
+    },
+    "/Physical Sky/lightSkyStatics": {
+     "Default Physical Sky": true
+    },
+    "/Physical Sky/lightning/channelLuminance": {
+     "Default Physical Sky": 10000000.0
+    },
+    "/Physical Sky/lightning/channelRadius": {
+     "Default Physical Sky": 0.11999999731779099
+    },
+    "/Physical Sky/lightning/cloudBaseChance": {
+     "Default Physical Sky": 35.0
+    },
+    "/Physical Sky/lightning/cloudLuminance": {
+     "Default Physical Sky": 1000.0
+    },
+    "/Physical Sky/lightning/color": {
+     "Default Physical Sky": [
+      0.8600000143051147,
+      0.8999999761581421,
+      1.0
+     ]
+    },
+    "/Physical Sky/lightning/distanceRange": {
+     "Default Physical Sky": [
+      0.3499999940395355,
+      7.0
+     ]
+    },
+    "/Physical Sky/lightning/groundChance": {
+     "Default Physical Sky": 35.0
+    },
+    "/Physical Sky/lightning/radius": {
+     "Default Physical Sky": 600.0
+    },
+    "/Physical Sky/lightning/rate": {
+     "Default Physical Sky": 3.0
+    },
+    "/Physical Sky/lightning/strokeCount": {
+     "Default Physical Sky": 3
+    },
+    "/Physical Sky/lightning/strokeDecay": {
+     "Default Physical Sky": 0.6499999761581421
+    },
+    "/Physical Sky/lightning/strokeDuration": {
+     "Default Physical Sky": 20.0
+    },
+    "/Physical Sky/lightning/strokeInterval": {
+     "Default Physical Sky": 90.0
+    },
+    "/Physical Sky/lightningIntensity": {
+     "Default Physical Sky": 0.0
+    },
+    "/Physical Sky/marchStepScale": {
+     "Default Physical Sky": 1.5
+    },
+    "/Physical Sky/masserColor": {
+     "Default Physical Sky": [
+      0.10000000149011612,
+      0.06000000238418579,
+      0.06000000238418579
+     ]
+    },
+    "/Physical Sky/masserDiscMatchLight": {
+     "Default Physical Sky": true
+    },
+    "/Physical Sky/masserDiskRad": {
+     "Default Physical Sky": 0.13962633907794952
+    },
+    "/Physical Sky/overrideDirLight": {
+     "Default Physical Sky": true
+    },
+    "/Physical Sky/ozoneAbsorption": {
+     "Default Physical Sky": [
+      2.291100025177002,
+      1.5404000282287598,
+      0.0
+     ]
+    },
+    "/Physical Sky/ozoneAbsorptionAP1": {
+     "Default Physical Sky": [
+      2.2499001026153564,
+      1.6601999998092651,
+      0.0
+     ]
+    },
+    "/Physical Sky/ozoneAltitude": {
+     "Default Physical Sky": 40.18025207519531
+    },
+    "/Physical Sky/ozoneThickness": {
+     "Default Physical Sky": 35.660709381103516
+    },
+    "/Physical Sky/planetRadius": {
+     "Default Physical Sky": 6360.0
+    },
+    "/Physical Sky/proceduralSun": {
+     "Default Physical Sky": true
+    },
+    "/Physical Sky/rayMarchRange": {
+     "Default Physical Sky": 16.0
+    },
+    "/Physical Sky/rayleighFalloff": {
+     "Default Physical Sky": 0.11498944461345673
+    },
+    "/Physical Sky/rayleighScatter": {
+     "Default Physical Sky": [
+      6.604899883270264,
+      12.345000267028809,
+      29.413000106811523
+     ]
+    },
+    "/Physical Sky/rayleighScatterAP1": {
+     "Default Physical Sky": [
+      6.9344000816345215,
+      12.020299911499023,
+      28.90999984741211
+     ]
+    },
+    "/Physical Sky/secundaColor": {
+     "Default Physical Sky": [
+      0.04000000283122063,
+      0.05000000074505806,
+      0.05000000074505806
+     ]
+    },
+    "/Physical Sky/secundaDiscMatchLight": {
+     "Default Physical Sky": true
+    },
+    "/Physical Sky/secundaDiskRad": {
+     "Default Physical Sky": 0.06981316953897476
+    },
+    "/Physical Sky/shadowVolumeRange": {
+     "Default Physical Sky": 8.0
+    },
+    "/Physical Sky/silverLiningMix": {
+     "Default Physical Sky": 1.0
+    },
+    "/Physical Sky/silverLiningSpread": {
+     "Default Physical Sky": 0.0
+    },
+    "/Physical Sky/skyStaticsBrightness": {
+     "Default Physical Sky": 1.0
+    },
+    "/Physical Sky/sunDiskRad": {
+     "Default Physical Sky": 0.009250244125723839
+    },
+    "/Physical Sky/sunlightColor": {
+     "Default Physical Sky": [
+      102.5711441040039,
+      99.4940185546875,
+      97.44258880615234
+     ]
+    },
+    "/Physical Sky/supercellStorms/states": {
+     "Default Physical Sky": []
+    },
+    "/Physical Sky/trMix": {
+     "Default Physical Sky": 1.0
+    },
+    "/Physical Sky/vanillaMix": {
+     "Default Physical Sky": 0.0
+    },
+    "/Physical Sky/voxelClouds/states": {
+     "Default Physical Sky": []
+    },
+    "/Physical Sky/worldspaceWhitelist/DLC01FalmerValley/zBottom": {
+     "Default Physical Sky": 3000.0
+    },
+    "/Physical Sky/worldspaceWhitelist/DLC1HunterHQWorld/zBottom": {
+     "Default Physical Sky": -14500.0
+    },
+    "/Physical Sky/worldspaceWhitelist/DLC2SolstheimWorld/zBottom": {
+     "Default Physical Sky": 256.0
+    },
+    "/Physical Sky/worldspaceWhitelist/MarkarthWorld/zBottom": {
+     "Default Physical Sky": -14500.0
+    },
+    "/Physical Sky/worldspaceWhitelist/RiftenWorld/zBottom": {
+     "Default Physical Sky": -14500.0
+    },
+    "/Physical Sky/worldspaceWhitelist/SolitudeWorld/zBottom": {
+     "Default Physical Sky": -14500.0
+    },
+    "/Physical Sky/worldspaceWhitelist/Tamriel/zBottom": {
+     "Default Physical Sky": -14500.0
+    },
+    "/Physical Sky/worldspaceWhitelist/WhiterunDragonsreachWorld/zBottom": {
+     "Default Physical Sky": -14500.0
+    },
+    "/Physical Sky/worldspaceWhitelist/WhiterunWorld/zBottom": {
+     "Default Physical Sky": -14500.0
+    },
+    "/Physical Sky/worldspaceWhitelist/WindhelmWorld/zBottom": {
+     "Default Physical Sky": -14500.0
+    },
+    "/Post Processing/Border/enabled": {
+     "Default Physical Sky": false,
+     "Default Post Processing": false
+    },
+    "/Post Processing/Border/settings/BorderColor": {
+     "Default Physical Sky": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "Default Post Processing": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "/Post Processing/Border/settings/DepthThreshold": {
+     "Default Physical Sky": 0.0,
+     "Default Post Processing": 0.0
+    },
+    "/Post Processing/Border/settings/Scale": {
+     "Default Physical Sky": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "Default Post Processing": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "/Post Processing/COD Bloom/enabled": {
+     "Default Physical Sky": true,
+     "Default Post Processing": true
+    },
+    "/Post Processing/COD Bloom/settings/BlendFactor": {
+     "Default Physical Sky": 0.009999999776482582,
+     "Default Post Processing": 0.4000000059604645
+    },
+    "/Post Processing/COD Bloom/settings/MipBlendFactor": {
+     "Default Physical Sky": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      0.0
+     ],
+     "Default Post Processing": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      0.0
+     ]
+    },
+    "/Post Processing/COD Bloom/settings/Threshold": {
+     "Default Physical Sky": 0.0,
+     "Default Post Processing": 3.0
+    },
+    "/Post Processing/COD Bloom/settings/UpsampleRadius": {
+     "Default Physical Sky": 5.0,
+     "Default Post Processing": 5.0
+    },
+    "/Post Processing/Camera/enabled": {
+     "Default Physical Sky": false,
+     "Default Post Processing": false
+    },
+    "/Post Processing/Camera/settings/AberrationFalloff": {
+     "Default Physical Sky": 3.5,
+     "Default Post Processing": 3.5
+    },
+    "/Post Processing/Camera/settings/BlurFalloff": {
+     "Default Physical Sky": 10.0,
+     "Default Post Processing": 10.0
+    },
+    "/Post Processing/Camera/settings/BlurRadius": {
+     "Default Physical Sky": 25.0,
+     "Default Post Processing": 25.0
+    },
+    "/Post Processing/Camera/settings/BlurStrength": {
+     "Default Physical Sky": 1.0,
+     "Default Post Processing": 1.0
+    },
+    "/Post Processing/Camera/settings/ChromaticAberration": {
+     "Default Physical Sky": [
+      -1.600000023841858,
+      -0.800000011920929,
+      0.0
+     ],
+     "Default Post Processing": [
+      -1.600000023841858,
+      -0.800000011920929,
+      0.0
+     ]
+    },
+    "/Post Processing/Camera/settings/GrainColor": {
+     "Default Physical Sky": 0.15000000596046448,
+     "Default Post Processing": 0.15000000596046448
+    },
+    "/Post Processing/Camera/settings/GrainIntensity": {
+     "Default Physical Sky": 0.07999999821186066,
+     "Default Post Processing": 0.07999999821186066
+    },
+    "/Post Processing/Camera/settings/GrainSize": {
+     "Default Physical Sky": 1.25,
+     "Default Post Processing": 1.25
+    },
+    "/Post Processing/Camera/settings/LensDistortion": {
+     "Default Physical Sky": 0.11999999731779099,
+     "Default Post Processing": 0.11999999731779099
+    },
+    "/Post Processing/Camera/settings/LensFOV": {
+     "Default Physical Sky": 90.0,
+     "Default Post Processing": 90.0
+    },
+    "/Post Processing/Color Grading and Tone Mapping/enabled": {
+     "Default Physical Sky": true,
+     "Default Post Processing": true
+    },
+    "/Post Processing/Color Grading and Tone Mapping/settings/ODRT1/clamp": {
+     "Default Physical Sky": 1,
+     "Default Post Processing": 1
+    },
+    "/Post Processing/Color Grading and Tone Mapping/settings/ODRT1/cwp": {
+     "Default Physical Sky": 2,
+     "Default Post Processing": 2
+    },
+    "/Post Processing/Color Grading and Tone Mapping/settings/ODRT1/cwp_lm": {
+     "Default Physical Sky": 0.25,
+     "Default Post Processing": 0.25
+    },
+    "/Post Processing/Color Grading and Tone Mapping/settings/ODRT1/input_color_space": {
+     "Default Physical Sky": 0,
+     "Default Post Processing": 0
+    },
+    "/Post Processing/Color Grading and Tone Mapping/settings/ODRT1/output_encoding": {
+     "Default Physical Sky": 0,
+     "Default Post Processing": 0
+    },
+    "/Post Processing/Color Grading and Tone Mapping/settings/ODRT1/pt_enable": {
+     "Default Physical Sky": 1,
+     "Default Post Processing": 1
+    },
+    "/Post Processing/Color Grading and Tone Mapping/settings/ODRT1/pt_hdr": {
+     "Default Physical Sky": 0.5,
+     "Default Post Processing": 0.5
+    },
+    "/Post Processing/Color Grading and Tone Mapping/settings/ODRT1/pt_lmh": {
+     "Default Physical Sky": 0.15000000596046448,
+     "Default Post Processing": 0.15000000596046448
+    },
+    "/Post Processing/Color Grading and Tone Mapping/settings/ODRT1/pt_lmh_b": {
+     "Default Physical Sky": 0.15000000596046448,
+     "Default Post Processing": 0.15000000596046448
+    },
+    "/Post Processing/Color Grading and Tone Mapping/settings/ODRT1/pt_lmh_r": {
+     "Default Physical Sky": 0.15000000596046448,
+     "Default Post Processing": 0.15000000596046448
+    },
+    "/Post Processing/Color Grading and Tone Mapping/settings/ODRT1/pt_lml": {
+     "Default Physical Sky": 0.5,
+     "Default Post Processing": 0.5
+    },
+    "/Post Processing/Color Grading and Tone Mapping/settings/ODRT1/pt_lml_b": {
+     "Default Physical Sky": 0.5,
+     "Default Post Processing": 0.5
+    },
+    "/Post Processing/Color Grading and Tone Mapping/settings/ODRT1/pt_lml_g": {
+     "Default Physical Sky": 0.0,
+     "Default Post Processing": 0.0
+    },
+    "/Post Processing/Color Grading and Tone Mapping/settings/ODRT1/pt_lml_r": {
+     "Default Physical Sky": 1.0,
+     "Default Post Processing": 1.0
+    },
+    "/Post Processing/Color Grading and Tone Mapping/settings/ODRT1/ptl_c": {
+     "Default Physical Sky": 0.05000000074505806,
+     "Default Post Processing": 0.05000000074505806
+    },
+    "/Post Processing/Color Grading and Tone Mapping/settings/ODRT1/ptl_enable": {
+     "Default Physical Sky": 1,
+     "Default Post Processing": 1
+    },
+    "/Post Processing/Color Grading and Tone Mapping/settings/ODRT1/ptl_m": {
+     "Default Physical Sky": 0.05999999865889549,
+     "Default Post Processing": 0.05999999865889549
+    },
+    "/Post Processing/Color Grading and Tone Mapping/settings/ODRT1/ptl_y": {
+     "Default Physical Sky": 0.05000000074505806,
+     "Default Post Processing": 0.05000000074505806
+    },
+    "/Post Processing/Color Grading and Tone Mapping/settings/ODRT1/ptm_enable": {
+     "Default Physical Sky": 1,
+     "Default Post Processing": 1
+    },
+    "/Post Processing/Color Grading and Tone Mapping/settings/ODRT1/ptm_high": {
+     "Default Physical Sky": -0.800000011920929,
+     "Default Post Processing": -0.800000011920929
+    },
+    "/Post Processing/Color Grading and Tone Mapping/settings/ODRT1/ptm_high_rng": {
+     "Default Physical Sky": 0.4000000059604645,
+     "Default Post Processing": 0.4000000059604645
+    },
+    "/Post Processing/Color Grading and Tone Mapping/settings/ODRT1/ptm_high_st": {
+     "Default Physical Sky": 0.4000000059604645,
+     "Default Post Processing": 0.4000000059604645
+    },
+    "/Post Processing/Color Grading and Tone Mapping/settings/ODRT1/ptm_low": {
+     "Default Physical Sky": 0.800000011920929,
+     "Default Post Processing": 0.800000011920929
+    },
+    "/Post Processing/Color Grading and Tone Mapping/settings/ODRT1/ptm_low_rng": {
+     "Default Physical Sky": 0.5,
+     "Default Post Processing": 0.5
+    },
+    "/Post Processing/Color Grading and Tone Mapping/settings/ODRT1/ptm_low_st": {
+     "Default Physical Sky": 0.4000000059604645,
+     "Default Post Processing": 0.4000000059604645
+    },
+    "/Post Processing/Color Grading and Tone Mapping/settings/ODRT1/rs_bw": {
+     "Default Physical Sky": 0.550000011920929,
+     "Default Post Processing": 0.550000011920929
+    },
+    "/Post Processing/Color Grading and Tone Mapping/settings/ODRT1/rs_rw": {
+     "Default Physical Sky": 0.25,
+     "Default Post Processing": 0.25
+    },
+    "/Post Processing/Color Grading and Tone Mapping/settings/ODRT1/rs_sa": {
+     "Default Physical Sky": 0.3499999940395355,
+     "Default Post Processing": 0.3499999940395355
+    },
+    "/Post Processing/Color Grading and Tone Mapping/settings/ODRT1/tn_Lg": {
+     "Default Physical Sky": 10.0,
+     "Default Post Processing": 10.0
+    },
+    "/Post Processing/Color Grading and Tone Mapping/settings/ODRT1/tn_Lp": {
+     "Default Physical Sky": 100.0,
+     "Default Post Processing": 100.0
+    },
+    "/Post Processing/Color Grading and Tone Mapping/settings/ODRT1/tn_con": {
+     "Default Physical Sky": 1.5,
+     "Default Post Processing": 1.5
+    },
+    "/Post Processing/Color Grading and Tone Mapping/settings/ODRT1/tn_gb": {
+     "Default Physical Sky": 0.12999999523162842,
+     "Default Post Processing": 0.12999999523162842
+    },
+    "/Post Processing/Color Grading and Tone Mapping/settings/ODRT1/tn_hcon": {
+     "Default Physical Sky": 0.0,
+     "Default Post Processing": 0.0
+    },
+    "/Post Processing/Color Grading and Tone Mapping/settings/ODRT1/tn_hcon_enable": {
+     "Default Physical Sky": 0,
+     "Default Post Processing": 0
+    },
+    "/Post Processing/Color Grading and Tone Mapping/settings/ODRT1/tn_hcon_pv": {
+     "Default Physical Sky": 1.0,
+     "Default Post Processing": 1.0
+    },
+    "/Post Processing/Color Grading and Tone Mapping/settings/ODRT1/tn_hcon_st": {
+     "Default Physical Sky": 4.0,
+     "Default Post Processing": 4.0
+    },
+    "/Post Processing/Color Grading and Tone Mapping/settings/ODRT1/tn_lcon": {
+     "Default Physical Sky": 0.4000000059604645,
+     "Default Post Processing": 0.4000000059604645
+    },
+    "/Post Processing/Color Grading and Tone Mapping/settings/ODRT1/tn_lcon_enable": {
+     "Default Physical Sky": 1,
+     "Default Post Processing": 1
+    },
+    "/Post Processing/Color Grading and Tone Mapping/settings/ODRT1/tn_lcon_w": {
+     "Default Physical Sky": 0.5,
+     "Default Post Processing": 0.5
+    },
+    "/Post Processing/Color Grading and Tone Mapping/settings/ODRT1/tn_off": {
+     "Default Physical Sky": 0.003000000026077032,
+     "Default Post Processing": 0.003000000026077032
+    },
+    "/Post Processing/Color Grading and Tone Mapping/settings/ODRT1/tn_sh": {
+     "Default Physical Sky": 0.5,
+     "Default Post Processing": 0.5
+    },
+    "/Post Processing/Color Grading and Tone Mapping/settings/ODRT1/tn_su": {
+     "Default Physical Sky": 1,
+     "Default Post Processing": 1
+    },
+    "/Post Processing/Color Grading and Tone Mapping/settings/ODRT1/tn_toe": {
+     "Default Physical Sky": 0.003000000026077032,
+     "Default Post Processing": 0.003000000026077032
+    },
+    "/Post Processing/Color Grading and Tone Mapping/settings/ODRT2/brl": {
+     "Default Physical Sky": 0.0,
+     "Default Post Processing": 0.0
+    },
+    "/Post Processing/Color Grading and Tone Mapping/settings/ODRT2/brl_b": {
+     "Default Physical Sky": -0.25,
+     "Default Post Processing": -0.25
+    },
+    "/Post Processing/Color Grading and Tone Mapping/settings/ODRT2/brl_enable": {
+     "Default Physical Sky": 1,
+     "Default Post Processing": 1
+    },
+    "/Post Processing/Color Grading and Tone Mapping/settings/ODRT2/brl_g": {
+     "Default Physical Sky": -1.25,
+     "Default Post Processing": -1.25
+    },
+    "/Post Processing/Color Grading and Tone Mapping/settings/ODRT2/brl_r": {
+     "Default Physical Sky": -1.25,
+     "Default Post Processing": -1.25
+    },
+    "/Post Processing/Color Grading and Tone Mapping/settings/ODRT2/brl_rng": {
+     "Default Physical Sky": 0.30000001192092896,
+     "Default Post Processing": 0.30000001192092896
+    },
+    "/Post Processing/Color Grading and Tone Mapping/settings/ODRT2/brl_st": {
+     "Default Physical Sky": 0.5,
+     "Default Post Processing": 0.5
+    },
+    "/Post Processing/Color Grading and Tone Mapping/settings/ODRT2/brlp": {
+     "Default Physical Sky": -0.5,
+     "Default Post Processing": -0.5
+    },
+    "/Post Processing/Color Grading and Tone Mapping/settings/ODRT2/brlp_b": {
+     "Default Physical Sky": -0.5,
+     "Default Post Processing": -0.5
+    },
+    "/Post Processing/Color Grading and Tone Mapping/settings/ODRT2/brlp_enable": {
+     "Default Physical Sky": 1,
+     "Default Post Processing": 1
+    },
+    "/Post Processing/Color Grading and Tone Mapping/settings/ODRT2/brlp_g": {
+     "Default Physical Sky": -1.25,
+     "Default Post Processing": -1.25
+    },
+    "/Post Processing/Color Grading and Tone Mapping/settings/ODRT2/brlp_r": {
+     "Default Physical Sky": -1.25,
+     "Default Post Processing": -1.25
+    },
+    "/Post Processing/Color Grading and Tone Mapping/settings/ODRT2/hc_enable": {
+     "Default Physical Sky": 1,
+     "Default Post Processing": 1
+    },
+    "/Post Processing/Color Grading and Tone Mapping/settings/ODRT2/hc_r": {
+     "Default Physical Sky": 1.0,
+     "Default Post Processing": 1.0
+    },
+    "/Post Processing/Color Grading and Tone Mapping/settings/ODRT2/hc_r_rng": {
+     "Default Physical Sky": 0.4000000059604645,
+     "Default Post Processing": 0.4000000059604645
+    },
+    "/Post Processing/Color Grading and Tone Mapping/settings/ODRT2/hs_b": {
+     "Default Physical Sky": 0.5,
+     "Default Post Processing": 0.5
+    },
+    "/Post Processing/Color Grading and Tone Mapping/settings/ODRT2/hs_b_rng": {
+     "Default Physical Sky": 1.0,
+     "Default Post Processing": 1.0
+    },
+    "/Post Processing/Color Grading and Tone Mapping/settings/ODRT2/hs_c": {
+     "Default Physical Sky": 0.25,
+     "Default Post Processing": 0.25
+    },
+    "/Post Processing/Color Grading and Tone Mapping/settings/ODRT2/hs_c_rng": {
+     "Default Physical Sky": 1.0,
+     "Default Post Processing": 1.0
+    },
+    "/Post Processing/Color Grading and Tone Mapping/settings/ODRT2/hs_cmy_enable": {
+     "Default Physical Sky": 1,
+     "Default Post Processing": 1
+    },
+    "/Post Processing/Color Grading and Tone Mapping/settings/ODRT2/hs_g": {
+     "Default Physical Sky": 0.3499999940395355,
+     "Default Post Processing": 0.3499999940395355
+    },
+    "/Post Processing/Color Grading and Tone Mapping/settings/ODRT2/hs_g_rng": {
+     "Default Physical Sky": 1.0,
+     "Default Post Processing": 1.0
+    },
+    "/Post Processing/Color Grading and Tone Mapping/settings/ODRT2/hs_m": {
+     "Default Physical Sky": 0.0,
+     "Default Post Processing": 0.0
+    },
+    "/Post Processing/Color Grading and Tone Mapping/settings/ODRT2/hs_m_rng": {
+     "Default Physical Sky": 1.0,
+     "Default Post Processing": 1.0
+    },
+    "/Post Processing/Color Grading and Tone Mapping/settings/ODRT2/hs_r": {
+     "Default Physical Sky": 0.5,
+     "Default Post Processing": 0.5
+    },
+    "/Post Processing/Color Grading and Tone Mapping/settings/ODRT2/hs_r_rng": {
+     "Default Physical Sky": 0.800000011920929,
+     "Default Post Processing": 0.800000011920929
+    },
+    "/Post Processing/Color Grading and Tone Mapping/settings/ODRT2/hs_rgb_enable": {
+     "Default Physical Sky": 1,
+     "Default Post Processing": 1
+    },
+    "/Post Processing/Color Grading and Tone Mapping/settings/ODRT2/hs_y": {
+     "Default Physical Sky": 0.25,
+     "Default Post Processing": 0.25
+    },
+    "/Post Processing/Color Grading and Tone Mapping/settings/ODRT2/hs_y_rng": {
+     "Default Physical Sky": 1.0,
+     "Default Post Processing": 1.0
+    },
+    "/Post Processing/Color Grading and Tone Mapping/settings/cdlOffset": {
+     "Default Physical Sky": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "Default Post Processing": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "/Post Processing/Color Grading and Tone Mapping/settings/contrast": {
+     "Default Physical Sky": [
+      1.0,
+      1.0,
+      1.0,
+      0.0
+     ],
+     "Default Post Processing": [
+      1.0,
+      1.0,
+      1.0,
+      0.0
+     ]
+    },
+    "/Post Processing/Color Grading and Tone Mapping/settings/currentTonemapper": {
+     "Default Physical Sky": "PsychoV",
+     "Default Post Processing": "PsychoV"
+    },
+    "/Post Processing/Color Grading and Tone Mapping/settings/enableAutoHDR": {
+     "Default Physical Sky": true,
+     "Default Post Processing": true
+    },
+    "/Post Processing/Color Grading and Tone Mapping/settings/enableTonemap": {
+     "Default Physical Sky": true,
+     "Default Post Processing": true
+    },
+    "/Post Processing/Color Grading and Tone Mapping/settings/exposureTemperatureTint": {
+     "Default Physical Sky": [
+      1.0,
+      65.0,
+      0.0,
+      0.0
+     ],
+     "Default Post Processing": [
+      1.0,
+      65.0,
+      0.0,
+      0.0
+     ]
+    },
+    "/Post Processing/Color Grading and Tone Mapping/settings/gain": {
+     "Default Physical Sky": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "Default Post Processing": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ]
+    },
+    "/Post Processing/Color Grading and Tone Mapping/settings/gameCinematicBlend": {
+     "Default Physical Sky": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "Default Post Processing": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "/Post Processing/Color Grading and Tone Mapping/settings/gameFadeBlend": {
+     "Default Physical Sky": 0.0,
+     "Default Post Processing": 0.0
+    },
+    "/Post Processing/Color Grading and Tone Mapping/settings/gameTintBlend": {
+     "Default Physical Sky": 0.0,
+     "Default Post Processing": 0.0
+    },
+    "/Post Processing/Color Grading and Tone Mapping/settings/gamma": {
+     "Default Physical Sky": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "Default Post Processing": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "/Post Processing/Color Grading and Tone Mapping/settings/highlightsGain": {
+     "Default Physical Sky": [
+      1.0,
+      1.0,
+      1.0,
+      0.0
+     ],
+     "Default Post Processing": [
+      1.0,
+      1.0,
+      1.0,
+      0.0
+     ]
+    },
+    "/Post Processing/Color Grading and Tone Mapping/settings/highlightsOffset": {
+     "Default Physical Sky": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "Default Post Processing": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "/Post Processing/Color Grading and Tone Mapping/settings/inOutGamma": {
+     "Default Physical Sky": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "Default Post Processing": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ]
+    },
+    "/Post Processing/Color Grading and Tone Mapping/settings/invertLog": {
+     "Default Physical Sky": true,
+     "Default Post Processing": true
+    },
+    "/Post Processing/Color Grading and Tone Mapping/settings/lift": {
+     "Default Physical Sky": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "Default Post Processing": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "/Post Processing/Color Grading and Tone Mapping/settings/logType": {
+     "Default Physical Sky": 0,
+     "Default Post Processing": 0
+    },
+    "/Post Processing/Color Grading and Tone Mapping/settings/midtonesGain": {
+     "Default Physical Sky": [
+      1.0,
+      1.0,
+      1.0,
+      0.0
+     ],
+     "Default Post Processing": [
+      1.0,
+      1.0,
+      1.0,
+      0.0
+     ]
+    },
+    "/Post Processing/Color Grading and Tone Mapping/settings/midtonesOffset": {
+     "Default Physical Sky": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "Default Post Processing": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "/Post Processing/Color Grading and Tone Mapping/settings/oklchColorMixer": {
+     "Default Physical Sky": [
+      [
+       0.0,
+       1.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       0.0
+      ]
+     ],
+     "Default Post Processing": [
+      [
+       0.0,
+       1.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       0.0
+      ]
+     ]
+    },
+    "/Post Processing/Color Grading and Tone Mapping/settings/oklchSaturation": {
+     "Default Physical Sky": [
+      1.0,
+      1.0,
+      0.0,
+      0.0
+     ],
+     "Default Post Processing": [
+      1.0,
+      1.0,
+      0.0,
+      0.0
+     ]
+    },
+    "/Post Processing/Color Grading and Tone Mapping/settings/pivot": {
+     "Default Physical Sky": [
+      0.18000000715255737,
+      0.18000000715255737,
+      0.18000000715255737,
+      0.0
+     ],
+     "Default Post Processing": [
+      0.18000000715255737,
+      0.18000000715255737,
+      0.18000000715255737,
+      0.0
+     ]
+    },
+    "/Post Processing/Color Grading and Tone Mapping/settings/power": {
+     "Default Physical Sky": [
+      1.0,
+      1.0,
+      1.0,
+      0.0
+     ],
+     "Default Post Processing": [
+      1.0,
+      1.0,
+      1.0,
+      0.0
+     ]
+    },
+    "/Post Processing/Color Grading and Tone Mapping/settings/processColorSpace": {
+     "Default Physical Sky": 5,
+     "Default Post Processing": 5
+    },
+    "/Post Processing/Color Grading and Tone Mapping/settings/shadowsGain": {
+     "Default Physical Sky": [
+      1.0,
+      1.0,
+      1.0,
+      0.0
+     ],
+     "Default Post Processing": [
+      1.0,
+      1.0,
+      1.0,
+      0.0
+     ]
+    },
+    "/Post Processing/Color Grading and Tone Mapping/settings/shadowsHighlightsRange": {
+     "Default Physical Sky": [
+      0.0,
+      0.30000001192092896,
+      0.550000011920929,
+      1.0
+     ],
+     "Default Post Processing": [
+      0.0,
+      0.30000001192092896,
+      0.550000011920929,
+      1.0
+     ]
+    },
+    "/Post Processing/Color Grading and Tone Mapping/settings/shadowsOffset": {
+     "Default Physical Sky": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "Default Post Processing": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "/Post Processing/Color Grading and Tone Mapping/settings/skipLDR": {
+     "Default Physical Sky": false,
+     "Default Post Processing": false
+    },
+    "/Post Processing/Color Grading and Tone Mapping/settings/skipLUT": {
+     "Default Physical Sky": false,
+     "Default Post Processing": false
+    },
+    "/Post Processing/Color Grading and Tone Mapping/settings/slope": {
+     "Default Physical Sky": [
+      1.0,
+      1.0,
+      1.0,
+      0.0
+     ],
+     "Default Post Processing": [
+      1.0,
+      1.0,
+      1.0,
+      0.0
+     ]
+    },
+    "/Post Processing/Color Grading and Tone Mapping/settings/tonemapParams": {
+     "Default Physical Sky": [
+      [
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ],
+      [
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ]
+     ],
+     "Default Post Processing": [
+      [
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ],
+      [
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ]
+     ]
+    },
+    "/Post Processing/Color Grading and Tone Mapping/settings/useLog": {
+     "Default Physical Sky": true,
+     "Default Post Processing": true
+    },
+    "/Post Processing/Color Grading and Tone Mapping/settings/useOpenDrt": {
+     "Default Physical Sky": true,
+     "Default Post Processing": true
+    },
+    "/Post Processing/Composite/enabled": {
+     "Default Physical Sky": true,
+     "Default Post Processing": true
+    },
+    "/Post Processing/Composite/settings": {
+     "Default Physical Sky": null,
+     "Default Post Processing": null
+    },
+    "/Post Processing/Depth of Field/enabled": {
+     "Default Physical Sky": false,
+     "Default Post Processing": false
+    },
+    "/Post Processing/Depth of Field/settings/AutoFocus": {
+     "Default Physical Sky": true,
+     "Default Post Processing": true
+    },
+    "/Post Processing/Depth of Field/settings/BlurQuality": {
+     "Default Physical Sky": 7.0,
+     "Default Post Processing": 7.0
+    },
+    "/Post Processing/Depth of Field/settings/BokehBladeCount": {
+     "Default Physical Sky": 6,
+     "Default Post Processing": 6
+    },
+    "/Post Processing/Depth of Field/settings/BokehBladeRoundness": {
+     "Default Physical Sky": 1.0,
+     "Default Post Processing": 1.0
+    },
+    "/Post Processing/Depth of Field/settings/BokehBusyFactor": {
+     "Default Physical Sky": 0.5,
+     "Default Post Processing": 0.5
+    },
+    "/Post Processing/Depth of Field/settings/BokehMode": {
+     "Default Physical Sky": 0,
+     "Default Post Processing": 0
+    },
+    "/Post Processing/Depth of Field/settings/FNumber": {
+     "Default Physical Sky": 5.599999904632568,
+     "Default Post Processing": 5.599999904632568
+    },
+    "/Post Processing/Depth of Field/settings/FarPlaneMaxBlur": {
+     "Default Physical Sky": 1.0,
+     "Default Post Processing": 1.0
+    },
+    "/Post Processing/Depth of Field/settings/FocalLength": {
+     "Default Physical Sky": 50.0,
+     "Default Post Processing": 50.0
+    },
+    "/Post Processing/Depth of Field/settings/FocusCoord": {
+     "Default Physical Sky": [
+      0.5,
+      0.5
+     ],
+     "Default Post Processing": [
+      0.5,
+      0.5
+     ]
+    },
+    "/Post Processing/Depth of Field/settings/GatherQuality": {
+     "Default Physical Sky": 0,
+     "Default Post Processing": 0
+    },
+    "/Post Processing/Depth of Field/settings/HighlightBoost": {
+     "Default Physical Sky": 0.0,
+     "Default Post Processing": 0.0
+    },
+    "/Post Processing/Depth of Field/settings/HighlightShape": {
+     "Default Physical Sky": 0,
+     "Default Post Processing": 0
+    },
+    "/Post Processing/Depth of Field/settings/HighlightShapeRotationAngle": {
+     "Default Physical Sky": 0.0,
+     "Default Post Processing": 0.0
+    },
+    "/Post Processing/Depth of Field/settings/ManualFocusPlane": {
+     "Default Physical Sky": 0.4000000059604645,
+     "Default Post Processing": 0.4000000059604645
+    },
+    "/Post Processing/Depth of Field/settings/MaxFarCoCRadius": {
+     "Default Physical Sky": 0.02500000037252903,
+     "Default Post Processing": 0.02500000037252903
+    },
+    "/Post Processing/Depth of Field/settings/MaxNearCoCRadius": {
+     "Default Physical Sky": 0.02500000037252903,
+     "Default Post Processing": 0.02500000037252903
+    },
+    "/Post Processing/Depth of Field/settings/NearFarDistanceCompensation": {
+     "Default Physical Sky": 1.0,
+     "Default Post Processing": 1.0
+    },
+    "/Post Processing/Depth of Field/settings/NearPlaneMaxBlur": {
+     "Default Physical Sky": 0.20000000298023224,
+     "Default Post Processing": 0.20000000298023224
+    },
+    "/Post Processing/Depth of Field/settings/PetzvalStrength": {
+     "Default Physical Sky": 0.0,
+     "Default Post Processing": 0.0
+    },
+    "/Post Processing/Depth of Field/settings/PostBlurSmoothing": {
+     "Default Physical Sky": 0.0,
+     "Default Post Processing": 0.0
+    },
+    "/Post Processing/Depth of Field/settings/SensorWidthMM": {
+     "Default Physical Sky": 36.0,
+     "Default Post Processing": 36.0
+    },
+    "/Post Processing/Depth of Field/settings/TransitionSpeed": {
+     "Default Physical Sky": 0.5,
+     "Default Post Processing": 0.5
+    },
+    "/Post Processing/Depth of Field/settings/UseAdaptiveGather": {
+     "Default Physical Sky": true,
+     "Default Post Processing": true
+    },
+    "/Post Processing/Depth of Field/settings/consoleSelection": {
+     "Default Physical Sky": true,
+     "Default Post Processing": true
+    },
+    "/Post Processing/Depth of Field/settings/targetFocus": {
+     "Default Physical Sky": false,
+     "Default Post Processing": false
+    },
+    "/Post Processing/Depth of Field/settings/targetFocusFocalLength": {
+     "Default Physical Sky": 50.0,
+     "Default Post Processing": 50.0
+    },
+    "/Post Processing/Histogram Auto Exposure/enabled": {
+     "Default Physical Sky": true,
+     "Default Post Processing": true
+    },
+    "/Post Processing/Histogram Auto Exposure/settings/AdaptArea": {
+     "Default Physical Sky": [
+      0.6000000238418579,
+      0.6000000238418579
+     ],
+     "Default Post Processing": [
+      0.6000000238418579,
+      0.6000000238418579
+     ]
+    },
+    "/Post Processing/Histogram Auto Exposure/settings/AdaptSpeed": {
+     "Default Physical Sky": 1.5,
+     "Default Post Processing": 1.5
+    },
+    "/Post Processing/Histogram Auto Exposure/settings/AdaptationRange": {
+     "Default Physical Sky": [
+      -2.0,
+      2.5
+     ],
+     "Default Post Processing": [
+      -3.0,
+      0.0
+     ]
+    },
+    "/Post Processing/Histogram Auto Exposure/settings/ExposureCompensation": {
+     "Default Physical Sky": 0.0,
+     "Default Post Processing": 0.0
+    },
+    "/Post Processing/Histogram Auto Exposure/settings/PurkinjeMaxEV": {
+     "Default Physical Sky": -1.0,
+     "Default Post Processing": -1.0
+    },
+    "/Post Processing/Histogram Auto Exposure/settings/PurkinjeStartEV": {
+     "Default Physical Sky": 1.5,
+     "Default Post Processing": 1.5
+    },
+    "/Post Processing/Histogram Auto Exposure/settings/PurkinjeStrength": {
+     "Default Physical Sky": 0.0,
+     "Default Post Processing": 0.0
+    },
+    "/Post Processing/Lens Flare/enabled": {
+     "Default Physical Sky": true,
+     "Default Post Processing": true
+    },
+    "/Post Processing/Lens Flare/settings/ApertureBlades": {
+     "Default Physical Sky": 6,
+     "Default Post Processing": 6
+    },
+    "/Post Processing/Lens Flare/settings/ApertureRotation": {
+     "Default Physical Sky": 0.0,
+     "Default Post Processing": 0.0
+    },
+    "/Post Processing/Lens Flare/settings/FFTResolution": {
+     "Default Physical Sky": 512,
+     "Default Post Processing": 512
+    },
+    "/Post Processing/Lens Flare/settings/FStop": {
+     "Default Physical Sky": 14.300000190734863,
+     "Default Post Processing": 14.300000190734863
+    },
+    "/Post Processing/Lens Flare/settings/GLocalMask": {
+     "Default Physical Sky": true,
+     "Default Post Processing": true
+    },
+    "/Post Processing/Lens Flare/settings/GhostChromaShift": {
+     "Default Physical Sky": 0.014999999664723873,
+     "Default Post Processing": 0.014999999664723873
+    },
+    "/Post Processing/Lens Flare/settings/GhostModeInt": {
+     "Default Physical Sky": 1,
+     "Default Post Processing": 1
+    },
+    "/Post Processing/Lens Flare/settings/GhostStrength": {
+     "Default Physical Sky": 0.30000001192092896,
+     "Default Post Processing": 0.30000001192092896
+    },
+    "/Post Processing/Lens Flare/settings/Ghosts": {
+     "Default Physical Sky": [
+      {
+       "Color": [
+        1.0,
+        0.800000011920929,
+        0.4000000059604645,
+        1.0
+       ],
+       "Enabled": true,
+       "KernelScale": 1.0,
+       "Scale": -1.5
+      },
+      {
+       "Color": [
+        1.0,
+        1.0,
+        0.6000000238418579,
+        1.0
+       ],
+       "Enabled": true,
+       "KernelScale": 1.0,
+       "Scale": 2.5
+      },
+      {
+       "Color": [
+        0.800000011920929,
+        0.800000011920929,
+        1.0,
+        1.0
+       ],
+       "Enabled": true,
+       "KernelScale": 1.0,
+       "Scale": -5.0
+      },
+      {
+       "Color": [
+        0.5,
+        1.0,
+        0.4000000059604645,
+        1.0
+       ],
+       "Enabled": true,
+       "KernelScale": 1.0,
+       "Scale": 10.0
+      },
+      {
+       "Color": [
+        0.5,
+        0.800000011920929,
+        1.0,
+        1.0
+       ],
+       "Enabled": true,
+       "KernelScale": 1.0,
+       "Scale": 0.699999988079071
+      },
+      {
+       "Color": [
+        0.8999999761581421,
+        1.0,
+        0.800000011920929,
+        1.0
+       ],
+       "Enabled": true,
+       "KernelScale": 1.0,
+       "Scale": -0.4000000059604645
+      },
+      {
+       "Color": [
+        1.0,
+        0.800000011920929,
+        0.4000000059604645,
+        1.0
+       ],
+       "Enabled": true,
+       "KernelScale": 1.0,
+       "Scale": -0.20000000298023224
+      },
+      {
+       "Color": [
+        0.8999999761581421,
+        0.699999988079071,
+        0.699999988079071,
+        1.0
+       ],
+       "Enabled": true,
+       "KernelScale": 1.0,
+       "Scale": -0.10000000149011612
+      }
+     ],
+     "Default Post Processing": [
+      {
+       "Color": [
+        1.0,
+        0.800000011920929,
+        0.4000000059604645,
+        1.0
+       ],
+       "Enabled": true,
+       "KernelScale": 1.0,
+       "Scale": -1.5
+      },
+      {
+       "Color": [
+        1.0,
+        1.0,
+        0.6000000238418579,
+        1.0
+       ],
+       "Enabled": true,
+       "KernelScale": 1.0,
+       "Scale": 2.5
+      },
+      {
+       "Color": [
+        0.800000011920929,
+        0.800000011920929,
+        1.0,
+        1.0
+       ],
+       "Enabled": true,
+       "KernelScale": 1.0,
+       "Scale": -5.0
+      },
+      {
+       "Color": [
+        0.5,
+        1.0,
+        0.4000000059604645,
+        1.0
+       ],
+       "Enabled": true,
+       "KernelScale": 1.0,
+       "Scale": 10.0
+      },
+      {
+       "Color": [
+        0.5,
+        0.800000011920929,
+        1.0,
+        1.0
+       ],
+       "Enabled": true,
+       "KernelScale": 1.0,
+       "Scale": 0.699999988079071
+      },
+      {
+       "Color": [
+        0.8999999761581421,
+        1.0,
+        0.800000011920929,
+        1.0
+       ],
+       "Enabled": true,
+       "KernelScale": 1.0,
+       "Scale": -0.4000000059604645
+      },
+      {
+       "Color": [
+        1.0,
+        0.800000011920929,
+        0.4000000059604645,
+        1.0
+       ],
+       "Enabled": true,
+       "KernelScale": 1.0,
+       "Scale": -0.20000000298023224
+      },
+      {
+       "Color": [
+        0.8999999761581421,
+        0.699999988079071,
+        0.699999988079071,
+        1.0
+       ],
+       "Enabled": true,
+       "KernelScale": 1.0,
+       "Scale": -0.10000000149011612
+      }
+     ]
+    },
+    "/Post Processing/Lens Flare/settings/HaloChromaShift": {
+     "Default Physical Sky": 0.014999999664723873,
+     "Default Post Processing": 0.014999999664723873
+    },
+    "/Post Processing/Lens Flare/settings/HaloCompression": {
+     "Default Physical Sky": 0.6499999761581421,
+     "Default Post Processing": 0.6499999761581421
+    },
+    "/Post Processing/Lens Flare/settings/HaloRadius": {
+     "Default Physical Sky": 0.5,
+     "Default Post Processing": 0.5
+    },
+    "/Post Processing/Lens Flare/settings/HaloStrength": {
+     "Default Physical Sky": 0.20000000298023224,
+     "Default Post Processing": 0.20000000298023224
+    },
+    "/Post Processing/Lens Flare/settings/HaloWidth": {
+     "Default Physical Sky": 0.5,
+     "Default Post Processing": 0.5
+    },
+    "/Post Processing/Lens Flare/settings/Intensity": {
+     "Default Physical Sky": 0.004999999888241291,
+     "Default Post Processing": 1.0
+    },
+    "/Post Processing/Lens Flare/settings/KernelScale": {
+     "Default Physical Sky": 0.10000000149011612,
+     "Default Post Processing": 0.10000000149011612
+    },
+    "/Post Processing/Lens Flare/settings/ThresholdEV": {
+     "Default Physical Sky": 3.0,
+     "Default Post Processing": 8.0
+    },
+    "/Post Processing/Lens Flare/settings/ThresholdRange": {
+     "Default Physical Sky": 1.0,
+     "Default Post Processing": 1.0
+    },
+    "/Post Processing/Lens Flare/settings/Tint": {
+     "Default Physical Sky": [
+      1.0,
+      0.8500000238418579,
+      0.699999988079071
+     ],
+     "Default Post Processing": [
+      1.0,
+      0.8500000238418579,
+      0.699999988079071
+     ]
+    },
+    "/Post Processing/Local Exposure/enabled": {
+     "Default Physical Sky": true,
+     "Default Post Processing": true
+    },
+    "/Post Processing/Local Exposure/settings/BaseBlend": {
+     "Default Physical Sky": 0.6000000238418579,
+     "Default Post Processing": 0.6000000238418579
+    },
+    "/Post Processing/Local Exposure/settings/BlurredLuminanceKernelSize": {
+     "Default Physical Sky": 50.0,
+     "Default Post Processing": 50.0
+    },
+    "/Post Processing/Local Exposure/settings/DetailStrength": {
+     "Default Physical Sky": 1.0,
+     "Default Post Processing": 1.0
+    },
+    "/Post Processing/Local Exposure/settings/Exposure": {
+     "Default Physical Sky": 0.699999988079071,
+     "Default Post Processing": 0.699999988079071
+    },
+    "/Post Processing/Local Exposure/settings/HighlightContrast": {
+     "Default Physical Sky": 0.75,
+     "Default Post Processing": 0.75
+    },
+    "/Post Processing/Local Exposure/settings/HighlightThreshold": {
+     "Default Physical Sky": 1.0,
+     "Default Post Processing": 1.0
+    },
+    "/Post Processing/Local Exposure/settings/HighlightThresholdStrength": {
+     "Default Physical Sky": 1.0,
+     "Default Post Processing": 1.0
+    },
+    "/Post Processing/Local Exposure/settings/MiddleGreyBias": {
+     "Default Physical Sky": 0.0,
+     "Default Post Processing": 0.0
+    },
+    "/Post Processing/Local Exposure/settings/ShadowContrast": {
+     "Default Physical Sky": 0.800000011920929,
+     "Default Post Processing": 0.800000011920929
+    },
+    "/Post Processing/Local Exposure/settings/ShadowThreshold": {
+     "Default Physical Sky": 1.0,
+     "Default Post Processing": 1.0
+    },
+    "/Post Processing/Local Exposure/settings/ShadowThresholdStrength": {
+     "Default Physical Sky": 1.0,
+     "Default Post Processing": 1.0
+    },
+    "/Post Processing/Local Exposure/settings/Strength": {
+     "Default Physical Sky": 1.0,
+     "Default Post Processing": 1.0
+    },
+    "/Post Processing/Motion Blur/enabled": {
+     "Default Physical Sky": false,
+     "Default Post Processing": false
+    },
+    "/Post Processing/Motion Blur/settings/SampleCount": {
+     "Default Physical Sky": 8,
+     "Default Post Processing": 8
+    },
+    "/Post Processing/Motion Blur/settings/ScalePreset": {
+     "Default Physical Sky": 4,
+     "Default Post Processing": 4
+    },
+    "/Post Processing/Motion Blur/settings/VelocityScale": {
+     "Default Physical Sky": 300.0,
+     "Default Post Processing": 300.0
+    },
+    "/Post Processing/Physical Glare/enabled": {
+     "Default Physical Sky": false,
+     "Default Post Processing": false
+    },
+    "/Post Processing/Physical Glare/settings/AdaptSpeed": {
+     "Default Physical Sky": 3.0,
+     "Default Post Processing": 3.0
+    },
+    "/Post Processing/Physical Glare/settings/ApertureBlades": {
+     "Default Physical Sky": 6,
+     "Default Post Processing": 6
+    },
+    "/Post Processing/Physical Glare/settings/ApertureMode": {
+     "Default Physical Sky": 0,
+     "Default Post Processing": 0
+    },
+    "/Post Processing/Physical Glare/settings/ApertureRotation": {
+     "Default Physical Sky": 0.0,
+     "Default Post Processing": 0.0
+    },
+    "/Post Processing/Physical Glare/settings/BladeRoughnessAmp": {
+     "Default Physical Sky": 0.30000001192092896,
+     "Default Post Processing": 0.30000001192092896
+    },
+    "/Post Processing/Physical Glare/settings/BladeRoughnessFreq": {
+     "Default Physical Sky": 20,
+     "Default Post Processing": 20
+    },
+    "/Post Processing/Physical Glare/settings/ChromaticSpread": {
+     "Default Physical Sky": 1.0,
+     "Default Post Processing": 1.0
+    },
+    "/Post Processing/Physical Glare/settings/DustCount": {
+     "Default Physical Sky": 295,
+     "Default Post Processing": 295
+    },
+    "/Post Processing/Physical Glare/settings/DustSize": {
+     "Default Physical Sky": 2.4000000953674316,
+     "Default Post Processing": 2.4000000953674316
+    },
+    "/Post Processing/Physical Glare/settings/EnableEyelashes": {
+     "Default Physical Sky": true,
+     "Default Post Processing": true
+    },
+    "/Post Processing/Physical Glare/settings/EyelashCount": {
+     "Default Physical Sky": 40,
+     "Default Post Processing": 40
+    },
+    "/Post Processing/Physical Glare/settings/EyelashCurvature": {
+     "Default Physical Sky": 0.30000001192092896,
+     "Default Post Processing": 0.30000001192092896
+    },
+    "/Post Processing/Physical Glare/settings/EyelashLength": {
+     "Default Physical Sky": 0.4000000059604645,
+     "Default Post Processing": 0.4000000059604645
+    },
+    "/Post Processing/Physical Glare/settings/FFTResolution": {
+     "Default Physical Sky": 1024,
+     "Default Post Processing": 1024
+    },
+    "/Post Processing/Physical Glare/settings/FStop": {
+     "Default Physical Sky": 2.799999952316284,
+     "Default Post Processing": 2.799999952316284
+    },
+    "/Post Processing/Physical Glare/settings/FresnelExponent": {
+     "Default Physical Sky": 0.0,
+     "Default Post Processing": 0.0
+    },
+    "/Post Processing/Physical Glare/settings/GratingCount": {
+     "Default Physical Sky": 200,
+     "Default Post Processing": 200
+    },
+    "/Post Processing/Physical Glare/settings/GratingStrength": {
+     "Default Physical Sky": 0.5,
+     "Default Post Processing": 0.5
+    },
+    "/Post Processing/Physical Glare/settings/Intensity": {
+     "Default Physical Sky": 0.10000000149011612,
+     "Default Post Processing": 0.10000000149011612
+    },
+    "/Post Processing/Physical Glare/settings/KernelScale": {
+     "Default Physical Sky": 1.0,
+     "Default Post Processing": 1.0
+    },
+    "/Post Processing/Physical Glare/settings/PSFNoiseFloor": {
+     "Default Physical Sky": 0.0010000000474974513,
+     "Default Post Processing": 0.0010000000474974513
+    },
+    "/Post Processing/Physical Glare/settings/PSFSharpness": {
+     "Default Physical Sky": 0.49000000953674316,
+     "Default Post Processing": 0.49000000953674316
+    },
+    "/Post Processing/Physical Glare/settings/PaddingRatio": {
+     "Default Physical Sky": 0.25,
+     "Default Post Processing": 0.25
+    },
+    "/Post Processing/Physical Glare/settings/ParticleCount": {
+     "Default Physical Sky": 200,
+     "Default Post Processing": 200
+    },
+    "/Post Processing/Physical Glare/settings/ParticleSize": {
+     "Default Physical Sky": 1.5,
+     "Default Post Processing": 1.5
+    },
+    "/Post Processing/Physical Glare/settings/ScatterStrength": {
+     "Default Physical Sky": 1.0,
+     "Default Post Processing": 1.0
+    },
+    "/Post Processing/Physical Glare/settings/ScratchCount": {
+     "Default Physical Sky": 4,
+     "Default Post Processing": 4
+    },
+    "/Post Processing/Physical Glare/settings/ScratchLength": {
+     "Default Physical Sky": 0.7900000214576721,
+     "Default Post Processing": 0.7900000214576721
+    },
+    "/Post Processing/Physical Glare/settings/ScratchOpacity": {
+     "Default Physical Sky": 0.3100000023841858,
+     "Default Post Processing": 0.3100000023841858
+    },
+    "/Post Processing/Physical Glare/settings/ScratchWidth": {
+     "Default Physical Sky": 2.0,
+     "Default Post Processing": 2.0
+    },
+    "/Post Processing/Physical Glare/settings/SphericalAberration": {
+     "Default Physical Sky": 0.0,
+     "Default Post Processing": 0.0
+    },
+    "/Post Processing/Physical Glare/settings/StarburstCount": {
+     "Default Physical Sky": 48,
+     "Default Post Processing": 48
+    },
+    "/Post Processing/Physical Glare/settings/StarburstIrregularity": {
+     "Default Physical Sky": 0.30000001192092896,
+     "Default Post Processing": 0.30000001192092896
+    },
+    "/Post Processing/Physical Glare/settings/StarburstStrength": {
+     "Default Physical Sky": 0.800000011920929,
+     "Default Post Processing": 0.800000011920929
+    },
+    "/Post Processing/Physical Glare/settings/SutureBranches": {
+     "Default Physical Sky": 3,
+     "Default Post Processing": 3
+    },
+    "/Post Processing/Physical Glare/settings/SutureStrength": {
+     "Default Physical Sky": 0.5,
+     "Default Post Processing": 0.5
+    },
+    "/Post Processing/Physical Glare/settings/SutureWidth": {
+     "Default Physical Sky": 2.0,
+     "Default Post Processing": 2.0
+    },
+    "/Post Processing/Physical Glare/settings/TearFilmComplexity": {
+     "Default Physical Sky": 8,
+     "Default Post Processing": 8
+    },
+    "/Post Processing/Physical Glare/settings/TearFilmSpeed": {
+     "Default Physical Sky": 2.0,
+     "Default Post Processing": 2.0
+    },
+    "/Post Processing/Physical Glare/settings/TearFilmStrength": {
+     "Default Physical Sky": 0.7799999713897705,
+     "Default Post Processing": 0.7799999713897705
+    },
+    "/Post Processing/Physical Glare/settings/ThresholdEV": {
+     "Default Physical Sky": 8.0,
+     "Default Post Processing": 8.0
+    },
+    "/Post Processing/Physical Lens/enabled": {
+     "Default Physical Sky": false,
+     "Default Post Processing": false
+    },
+    "/Post Processing/Physical Lens/settings/AlignmentVariation": {
+     "Default Physical Sky": 0.20000000298023224,
+     "Default Post Processing": 0.20000000298023224
+    },
+    "/Post Processing/Physical Lens/settings/ApertureBlades": {
+     "Default Physical Sky": 0,
+     "Default Post Processing": 0
+    },
+    "/Post Processing/Physical Lens/settings/ApertureRotation": {
+     "Default Physical Sky": 0.0,
+     "Default Post Processing": 0.0
+    },
+    "/Post Processing/Physical Lens/settings/Coating": {
+     "Default Physical Sky": 1.0,
+     "Default Post Processing": 1.0
+    },
+    "/Post Processing/Physical Lens/settings/Diffraction": {
+     "Default Physical Sky": true,
+     "Default Post Processing": true
+    },
+    "/Post Processing/Physical Lens/settings/DirtDensity": {
+     "Default Physical Sky": 1.0,
+     "Default Post Processing": 1.0
+    },
+    "/Post Processing/Physical Lens/settings/DirtOpacity": {
+     "Default Physical Sky": 1.0,
+     "Default Post Processing": 1.0
+    },
+    "/Post Processing/Physical Lens/settings/DirtSize": {
+     "Default Physical Sky": 1.0,
+     "Default Post Processing": 1.0
+    },
+    "/Post Processing/Physical Lens/settings/FNumber": {
+     "Default Physical Sky": 5.599999904632568,
+     "Default Post Processing": 5.599999904632568
+    },
+    "/Post Processing/Physical Lens/settings/FocusDistanceM": {
+     "Default Physical Sky": 0.0,
+     "Default Post Processing": 0.0
+    },
+    "/Post Processing/Physical Lens/settings/GhostDiffraction": {
+     "Default Physical Sky": 0.6000000238418579,
+     "Default Post Processing": 0.6000000238418579
+    },
+    "/Post Processing/Physical Lens/settings/ImageEffects": {
+     "Default Physical Sky": true,
+     "Default Post Processing": true
+    },
+    "/Post Processing/Physical Lens/settings/Intensity": {
+     "Default Physical Sky": 1.0,
+     "Default Post Processing": 1.0
+    },
+    "/Post Processing/Physical Lens/settings/LensPreset": {
+     "Default Physical Sky": 0,
+     "Default Post Processing": 0
+    },
+    "/Post Processing/Physical Lens/settings/MaxSources": {
+     "Default Physical Sky": 8,
+     "Default Post Processing": 8
+    },
+    "/Post Processing/Physical Lens/settings/ScratchLength": {
+     "Default Physical Sky": 1.0,
+     "Default Post Processing": 1.0
+    },
+    "/Post Processing/Physical Lens/settings/ScratchSpread": {
+     "Default Physical Sky": 180.0,
+     "Default Post Processing": 180.0
+    },
+    "/Post Processing/Physical Lens/settings/StarburstIntensity": {
+     "Default Physical Sky": 0.019999999552965164,
+     "Default Post Processing": 0.019999999552965164
+    },
+    "/Post Processing/Physical Lens/settings/StarburstSize": {
+     "Default Physical Sky": 10.0,
+     "Default Post Processing": 10.0
+    },
+    "/Post Processing/Physical Lens/settings/SurfaceScatter": {
+     "Default Physical Sky": 0.25,
+     "Default Post Processing": 0.25
+    },
+    "/Post Processing/Physical Lens/settings/ThresholdEV": {
+     "Default Physical Sky": 3.0,
+     "Default Post Processing": 3.0
+    },
+    "/Post Processing/Physical Lens/settings/ZoomPosition": {
+     "Default Physical Sky": 0.0,
+     "Default Post Processing": 0.0
+    },
+    "/Post Processing/Vignette/enabled": {
+     "Default Physical Sky": true,
+     "Default Post Processing": true
+    },
+    "/Post Processing/Vignette/settings/FocalLength": {
+     "Default Physical Sky": 1.0,
+     "Default Post Processing": 1.0
+    },
+    "/Post Processing/Vignette/settings/Power": {
+     "Default Physical Sky": 3.0,
+     "Default Post Processing": 3.0
+    },
+    "/Post Processing/cinematic_camera/Enabled": {
+     "Default Physical Sky": false,
+     "Default Post Processing": false
+    },
+    "/Post Processing/cinematic_camera/Exposure/ExposureCompensationEV": {
+     "Default Physical Sky": 0.0,
+     "Default Post Processing": 0.0
+    },
+    "/Post Processing/cinematic_camera/Exposure/FrameRate": {
+     "Default Physical Sky": 24.0,
+     "Default Post Processing": 24.0
+    },
+    "/Post Processing/cinematic_camera/Exposure/ISO": {
+     "Default Physical Sky": 100.0,
+     "Default Post Processing": 100.0
+    },
+    "/Post Processing/cinematic_camera/Exposure/MaxISO": {
+     "Default Physical Sky": 12800.0,
+     "Default Post Processing": 12800.0
+    },
+    "/Post Processing/cinematic_camera/Exposure/MinISO": {
+     "Default Physical Sky": 25.0,
+     "Default Post Processing": 25.0
+    },
+    "/Post Processing/cinematic_camera/Exposure/Mode": {
+     "Default Physical Sky": 0,
+     "Default Post Processing": 0
+    },
+    "/Post Processing/cinematic_camera/Exposure/ShutterAngleDeg": {
+     "Default Physical Sky": 180.0,
+     "Default Post Processing": 180.0
+    },
+    "/Post Processing/cinematic_camera/Filmback/GateFit": {
+     "Default Physical Sky": 0,
+     "Default Post Processing": 0
+    },
+    "/Post Processing/cinematic_camera/Filmback/Preset": {
+     "Default Physical Sky": 0,
+     "Default Post Processing": 0
+    },
+    "/Post Processing/cinematic_camera/Filmback/SensorHeightMM": {
+     "Default Physical Sky": 24.0,
+     "Default Post Processing": 24.0
+    },
+    "/Post Processing/cinematic_camera/Filmback/SensorWidthMM": {
+     "Default Physical Sky": 36.0,
+     "Default Post Processing": 36.0
+    },
+    "/Post Processing/cinematic_camera/Focus/ManualDistanceM": {
+     "Default Physical Sky": 10.0,
+     "Default Post Processing": 10.0
+    },
+    "/Post Processing/cinematic_camera/Focus/Mode": {
+     "Default Physical Sky": 1,
+     "Default Post Processing": 1
+    },
+    "/Post Processing/cinematic_camera/Focus/ScreenPointUV": {
+     "Default Physical Sky": [
+      0.5,
+      0.5
+     ],
+     "Default Post Processing": [
+      0.5,
+      0.5
+     ]
+    },
+    "/Post Processing/cinematic_camera/Focus/TransitionSpeed": {
+     "Default Physical Sky": 0.5,
+     "Default Post Processing": 0.5
+    },
+    "/Post Processing/cinematic_camera/Lens/ApertureBladeCount": {
+     "Default Physical Sky": 6,
+     "Default Post Processing": 6
+    },
+    "/Post Processing/cinematic_camera/Lens/ApertureBladeRotationDeg": {
+     "Default Physical Sky": 0.0,
+     "Default Post Processing": 0.0
+    },
+    "/Post Processing/cinematic_camera/Lens/ApertureRoundness": {
+     "Default Physical Sky": 0.5,
+     "Default Post Processing": 0.5
+    },
+    "/Post Processing/cinematic_camera/Lens/FNumber": {
+     "Default Physical Sky": 2.799999952316284,
+     "Default Post Processing": 2.799999952316284
+    },
+    "/Post Processing/cinematic_camera/Lens/FocalLengthMM": {
+     "Default Physical Sky": 50.0,
+     "Default Post Processing": 50.0
+    },
+    "/Procedural Sun/cloudOcclusionStrength": {
+     "Default Post Processing": 3.0
+    },
+    "/Procedural Sun/diskIntensity": {
+     "Default Post Processing": 2000.0
+    },
+    "/Procedural Sun/edgeSoftness": {
+     "Default Post Processing": 1.0
+    },
+    "/Procedural Sun/enabled": {
+     "Default Post Processing": 1
+    },
+    "/Procedural Sun/haloAngularWidth": {
+     "Default Post Processing": 0.0872664675116539
+    },
+    "/Procedural Sun/haloEnabled": {
+     "Default Post Processing": 1
+    },
+    "/Procedural Sun/haloFalloff": {
+     "Default Post Processing": 9.300000190734863
+    },
+    "/Procedural Sun/haloIntensity": {
+     "Default Post Processing": 20.0
+    },
+    "/Procedural Sun/sunDiskAngularRadius": {
+     "Default Post Processing": 0.009250245057046413
+    },
+    "/Real Rain/Enable": {
+     "Default Physical Sky": true,
+     "Default Post Processing": true
+    },
+    "/Real Rain/MotionStretch": {
+     "Default Physical Sky": 0.9,
+     "Default Post Processing": 0.9
+    },
+    "/Real Rain/MotionTransparency": {
+     "Default Physical Sky": 0.0,
+     "Default Post Processing": 0.0
+    },
+    "/Sky Sync/CrescentMoonIntensity": {
+     "Default Physical Sky": 0.25,
+     "Default Post Processing": 0.25
+    },
+    "/Sky Sync/CustomAngle": {
+     "Default Physical Sky": -35.0,
+     "Default Post Processing": -35.0
+    },
+    "/Sky Sync/DimSunlightUnderHorizon": {
+     "Default Physical Sky": true,
+     "Default Post Processing": true
+    },
+    "/Sky Sync/DimVolumetricLighting": {
+     "Default Physical Sky": true,
+     "Default Post Processing": true
+    },
+    "/Sky Sync/DisabledWorldspaces": {
+     "Default Physical Sky": [
+      "Blackreach",
+      "AlftandWorld",
+      "Sovngarde",
+      "DLC01SoulCairn",
+      "DLC01Boneyard",
+      "DLC2ApocryphaWorld"
+     ],
+     "Default Post Processing": [
+      "Blackreach",
+      "AlftandWorld",
+      "Sovngarde",
+      "DLC01SoulCairn",
+      "DLC01Boneyard",
+      "DLC2ApocryphaWorld"
+     ]
+    },
+    "/Sky Sync/Enabled": {
+     "Default Physical Sky": true,
+     "Default Post Processing": true
+    },
+    "/Sky Sync/FullMoonIntensity": {
+     "Default Physical Sky": 1.0,
+     "Default Post Processing": 1.0
+    },
+    "/Sky Sync/HorizonElevation": {
+     "Default Physical Sky": -1.0,
+     "Default Post Processing": -1.0
+    },
+    "/Sky Sync/HorizonFadeElevation": {
+     "Default Physical Sky": 7.0,
+     "Default Post Processing": 7.0
+    },
+    "/Sky Sync/HorizonFadeHours": {
+     "Default Physical Sky": 0.699999988079071,
+     "Default Post Processing": 0.699999988079071
+    },
+    "/Sky Sync/MinShadowElevation": {
+     "Default Physical Sky": 7.0,
+     "Default Post Processing": 7.0
+    },
+    "/Sky Sync/MoonLightSource": {
+     "Default Physical Sky": 0,
+     "Default Post Processing": 0
+    },
+    "/Sky Sync/NewMoonIntensity": {
+     "Default Physical Sky": 0.05000000074505806,
+     "Default Post Processing": 0.05000000074505806
+    },
+    "/Sky Sync/ShadowTransitionDuration": {
+     "Default Physical Sky": 300.0,
+     "Default Post Processing": 300.0
+    },
+    "/Sky Sync/SunPath": {
+     "Default Physical Sky": 1,
+     "Default Post Processing": 1
+    },
+    "/Sky Sync/UseAlternateSunPath": {
+     "Default Physical Sky": true,
+     "Default Post Processing": true
+    },
+    "/Skylighting/MaxZenith": {
+     "Default Physical Sky": 1.570796251296997,
+     "Default Post Processing": 1.570796251296997
+    },
+    "/Skylighting/MinDiffuseVisibility": {
+     "Default Physical Sky": 0.009999999776482582,
+     "Default Post Processing": 0.009999999776482582
+    },
+    "/Skylighting/MinSpecularVisibility": {
+     "Default Physical Sky": 0.009999999776482582,
+     "Default Post Processing": 0.009999999776482582
+    },
+    "/Volumetric Lighting/ExteriorCustomSize/Depth": {
+     "Default Physical Sky": 90,
+     "Default Post Processing": 90
+    },
+    "/Volumetric Lighting/ExteriorCustomSize/Height": {
+     "Default Physical Sky": 192,
+     "Default Post Processing": 192
+    },
+    "/Volumetric Lighting/ExteriorCustomSize/Width": {
+     "Default Physical Sky": 320,
+     "Default Post Processing": 320
+    },
+    "/Volumetric Lighting/ExteriorEnabled": {
+     "Default Physical Sky": false,
+     "Default Post Processing": false
+    },
+    "/Volumetric Lighting/ExteriorQuality": {
+     "Default Physical Sky": 2,
+     "Default Post Processing": 2
+    },
+    "/Volumetric Lighting/InteriorCustomSize/Depth": {
+     "Dynamic Window Shadows": 400
+    },
+    "/Volumetric Lighting/InteriorQuality": {
+     "Dynamic Window Shadows": 3
+    }
+   }
+  },
+  "baselineOrderVersion": 1,
+  "baselinePackIds": [
+   "Dynamic Window Shadows",
+   "Lumina"
+  ],
+  "baselinePackOrder": [
+   "Default Post Processing",
+   "Default Physical Sky",
+   "legacy:effects11",
+   "Dynamic Window Shadows",
+   "Lumina"
+  ],
+  "bootPreferencesVersion": 1,
+  "disabledBaselinePackIds": [],
+  "disabledScenePackIds": [
+   "Default Physical Sky",
+   "Default Post Processing"
+  ],
+  "enabledScenePackIds": [
+   "Dynamic Window Shadows",
+   "legacy:effects11"
+  ],
+  "featureSettingsVersion": 1,
+  "lastSharedActivePackId": "legacy:effects11",
+  "lastSharedBaselinePackIds": [
+   "Dynamic Window Shadows",
+   "Lumina"
+  ],
+  "loadOrder": [
+   "legacy:effects11",
+   "Dynamic Window Shadows",
+   "Lumina"
+  ],
+  "normalizedFeatureNames": [
+   "True PBR",
+   "Foliage Lighting",
+   "Volumetric Shadows",
+   "Grass Lighting",
+   "Grass Collision",
+   "Grass Optimizations",
+   "Screen Space Shadows",
+   "Extended Materials",
+   "Wetness Effects",
+   "Light Limit Fix",
+   "Dynamic Cubemaps",
+   "Cloud Shadows",
+   "Cloud Relight",
+   "Procedural Sun",
+   "Water Effects",
+   "Performance Overlay",
+   "Subsurface Scattering",
+   "LOD Shadows",
+   "Terrain Shadows",
+   "Screen Space GI",
+   "Skylighting",
+   "Sky Sync",
+   "Terrain Blending",
+   "Terrain Helper",
+   "Vanilla Fresnel",
+   "Volumetric Lighting",
+   "LOD Blending",
+   "Hair Specular",
+   "Interior Sun",
+   "Fur Shells",
+   "Terrain Variation",
+   "Image Based Lighting",
+   "Extended Translucency",
+   "Upscaling",
+   "Developer Tools",
+   "Weather Picker",
+   "CS Utility",
+   "Wind",
+   "Screenshot",
+   "Linear Lighting",
+   "Effects11",
+   "Rain Refraction",
+   "Unified Water",
+   "Exponential Height Fog",
+   "Snow Cover",
+   "Snow Deformation",
+   "Advanced Skin",
+   "Reverse Z-Buffer",
+   "Post Processing",
+   "VR",
+   "CS Editor",
+   "HDR Display",
+   "Tree Wind",
+   "Procedural Aurora",
+   "Atmosphere and Fog",
+   "Physical Sky",
+   "Detail Maps",
+   "Horizon Fix",
+   "Screen Space Physical Particles",
+   "Physical Blood",
+   "Physical Leaves",
+   "Physical Snow",
+   "Light Bleed Fix",
+   "Extended Horizon",
+   "DX12",
+   "Atmospheric Optics",
+   "Real Rain"
+  ],
+  "pipeline": "Effects11",
+  "pipelineRevision": 5
+ },
+ "Procedural Aurora": {
+  "BodyColor": [
+   0.15000000596046448,
+   1.0,
+   0.44999998807907104
+  ],
+  "Brightness": 0.75,
+  "CrownColor": [
+   1.0,
+   0.2800000011920929,
+   0.41999998688697815
+  ],
+  "CrownStart": 0.2199999988079071,
+  "CurtainCount": 7,
+  "CurtainSize": 1.0,
+  "Enabled": true,
+  "FringeAmount": 0.75,
+  "FringeColor": [
+   0.699999988079071,
+   1.0,
+   0.5
+  ],
+  "GreatStormChance": 0.20000000298023224,
+  "Haze": 0.800000011920929,
+  "Nebula": 0.800000011920929,
+  "NewPatternEachNight": true,
+  "RayStrength": 0.8500000238418579,
+  "Softness": 0.699999988079071,
+  "Speed": 0.6000000238418579
+ },
+ "Replace Original Shaders": {
+  "BloodSplatter": true,
+  "DistantTree": true,
+  "Effect": true,
+  "Grass": true,
+  "ImageSpace": true,
+  "Lighting": true,
+  "Particle": true,
+  "Sky": true,
+  "Utility": true,
+  "Water": true
+ },
+ "Reverse Z-Buffer": {
+  "EnableReverseZBuffer": true
+ },
+ "Screen Space GI": {
+  "AOPower": 1.0,
+  "AORadius": 256.0,
+  "BlurRadius": 2.0,
+  "DebugUseUnjitteredCameraReconstruction": false,
+  "DepthDisocclusion": 0.10000000149011612,
+  "DepthFadeRange": [
+   40000.0,
+   50000.0
+  ],
+  "DistanceNormalisation": 2.0,
+  "EnableAdaptiveSampling": false,
+  "EnableBlur": true,
+  "EnableExperimentalSpecularGI": false,
+  "EnableGI": false,
+  "EnableTemporalDenoiser": true,
+  "EnableVanillaSSAO": false,
+  "Enabled": true,
+  "GIDistanceCompensation": 0.0,
+  "GIRadius": 256.0,
+  "GISaturation": 0.7999998927116394,
+  "GIStrength": 1.0,
+  "MaxAccumFrames": 16,
+  "MinScreenRadius": 0.009999999776482582,
+  "NormalDisocclusion": 0.10000000149011612,
+  "NumSlices": 3,
+  "NumSteps": 6,
+  "ResolutionMode": 1,
+  "ResourceProfile": 0,
+  "Thickness": 32.0,
+  "UseStereoReproject": true
+ },
+ "Screen Space Shadows": {
+  "BilinearThreshold": 0.019999999552965164,
+  "Enable": 1,
+  "EnableFoveated": 0,
+  "EnableStereoSync": true,
+  "SampleCount": 1,
+  "ShadowContrast": 1.0,
+  "SurfaceThickness": 0.019999999552965164
+ },
+ "Screenshot": {
+  "ApplyCropToScreenshot": true,
+  "CopyToClipboard": false,
+  "CropH": 1.0,
+  "CropPresets": [
+   {
+    "name": "Full Frame",
+    "uv": [
+     0.0,
+     0.0,
+     1.0,
+     1.0
+    ]
+   }
+  ],
+  "CropW": 1.0,
+  "CropX": 0.0,
+  "CropY": 0.0,
+  "HdrPngBitDepth": 11,
+  "ScreenshotPath": "Screenshots",
+  "SdrUsePng": true,
+  "SeenDefaultPresetNames": [],
+  "SelectedPresetIndex": 0
+ },
+ "Skylighting": {
+  "EnableIncrementalProbeUpdates": false,
+  "EnableReducedUpdateFrequency": false,
+  "EnableSkylighting": true,
+  "OcclusionUpdateInterval": 1,
+  "ProbeArrayWorldSizeCells": 2.44140625,
+  "ProbeGridQuality": 2,
+  "ProbeUpdateInterval": 1,
+  "StableSliceCount": 16
+ },
+ "Snow Cover": {
+  "AffectFloraTint": 0,
+  "AffectHavok": 0,
+  "Enable": 1,
+  "EnableExpensiveFoliage": 1,
+  "FireMeltEnabled": true,
+  "FireMeltRadiusScale": 4.0,
+  "FireMeltStrength": 1.0,
+  "RooftopExposure": 0.699999988079071,
+  "RooftopHeight": 192.0,
+  "RooftopSnow": 3000.0,
+  "SnowHeightOffset": 0.0,
+  "SurvivalEnabled": true
+ },
+ "Snow Deformation": {
+  "DensityFloor": true,
+  "Enabled": true,
+  "SnowDrag": true,
+  "SnowSlowsMovers": false,
+  "WeightResponse": true
+ },
+ "Subsurface Scattering": {
+  "BaseProfile": {
+   "BlurRadius": 1.0,
+   "Falloff": [
+    0.5600000023841858,
+    0.5600000023841858,
+    0.5600000023841858
+   ],
+   "Strength": [
+    0.47999998927116394,
+    0.4099999964237213,
+    0.2800000011920929
+   ],
+   "Thickness": 1.0
+  },
+  "BurleySamples": 16,
+  "CharacterLightingStrength": 1.0,
+  "EnableCharacterLighting": 0,
+  "HumanProfile": {
+   "BlurRadius": 1.0,
+   "Falloff": [
+    1.0,
+    0.3700000047683716,
+    0.30000001192092896
+   ],
+   "Strength": [
+    0.47999998927116394,
+    0.4099999964237213,
+    0.2800000011920929
+   ],
+   "Thickness": 1.0
+  },
+  "MeanFreePathBase": [
+   0.5600000023841858,
+   0.5600000023841858,
+   0.5600000023841858,
+   2.6700000762939453
+  ],
+  "MeanFreePathHuman": [
+   1.0,
+   0.3700000047683716,
+   0.30000001192092896,
+   2.6700000762939453
+  ],
+  "SSMode": 1,
+  "ScatterMode": 2
+ },
+ "Terrain Blending": {
+  "Enabled": 1
+ },
+ "Terrain Shadows": {
+  "EnableTerrainShadow": true
+ },
+ "Terrain Variation": {
+  "enableMeshSupport": 1
+ },
+ "Tree Wind": {
+  "Amplitude": 80.0,
+  "BaseSpeed": 0.6000000238418579,
+  "BendExponent": 1.5,
+  "Enabled": true,
+  "Flutter": 0.25,
+  "FlutterShare": 0.6000000238418579,
+  "FlutterSpeed": 7.0,
+  "GustCloudy": 0.3499999940395355,
+  "GustRainy": 1.0,
+  "GustRarityCalm": 40.0,
+  "GustRarityStorm": 4.0,
+  "GustSnow": 0.8500000238418579,
+  "GustStrengthCalm": 1.0,
+  "GustStrengthStorm": 4.0,
+  "GustWindCalm": 0.15000000596046448,
+  "GustWindStorm": 0.6000000238418579,
+  "MinDistance": 10000.0,
+  "NearRampEnd": 40000.0,
+  "NearScale": 0.6000000238418579,
+  "TreeModSupport": true,
+  "TreeSpread": 2.5,
+  "WindSpeedGain": 1.399999976158142
+ },
+ "True PBR": {
+  "EnableMicroShadows": 1,
+  "EnableVerboseJsonLogging": false,
+  "MicroShadowStrength": 1.0,
+  "VertexAOStrength": 1.0
+ },
+ "Upscaling": {
+  "dlssgFramesToGenerate": 1,
+  "enableDLSSFrameGen": false,
+  "foveatedRender": {
+   "CropH": 0.75,
+   "CropPresets": [
+    {
+     "name": "Full Eye",
+     "uv": [
+      0.0,
+      0.0,
+      1.0,
+      1.0
+     ]
+    },
+    {
+     "name": "Center 75%",
+     "uv": [
+      0.125,
+      0.125,
+      0.75,
+      0.75
+     ]
+    },
+    {
+     "name": "Center 50%",
+     "uv": [
+      0.25,
+      0.25,
+      0.5,
+      0.5
+     ]
+    },
+    {
+     "name": "Nasal Convergence 50%",
+     "right_uv": [
+      0.0,
+      0.25,
+      0.5,
+      0.5
+     ],
+     "uv": [
+      0.5,
+      0.25,
+      0.5,
+      0.5
+     ]
+    },
+    {
+     "name": "Nasal Convergence 60%",
+     "right_uv": [
+      0.0,
+      0.20000000298023224,
+      0.6000000238418579,
+      0.6000000238418579
+     ],
+     "uv": [
+      0.4000000059604645,
+      0.20000000298023224,
+      0.6000000238418579,
+      0.6000000238418579
+     ]
+    },
+    {
+     "name": "Nasal Convergence 70%",
+     "right_uv": [
+      0.0,
+      0.15000000596046448,
+      0.699999988079071,
+      0.699999988079071
+     ],
+     "uv": [
+      0.30000001192092896,
+      0.15000000596046448,
+      0.699999988079071,
+      0.699999988079071
+     ]
+    }
+   ],
+   "CropRightH": 0.75,
+   "CropRightW": 0.75,
+   "CropRightX": 0.125,
+   "CropRightY": 0.125,
+   "CropW": 0.75,
+   "CropX": 0.125,
+   "CropY": 0.125,
+   "SeenDefaultPresetNames": [
+    "Full Eye",
+    "Center 75%",
+    "Center 50%",
+    "Nasal Convergence 50%",
+    "Nasal Convergence 60%",
+    "Nasal Convergence 70%"
+   ],
+   "SelectedPresetIndex": 1,
+   "debugVisualize": 0,
+   "dlssMode": 0,
+   "enabled": 0,
+   "gazeFollow": true,
+   "gazeSource": 0,
+   "peripheryAAMode": 1,
+   "peripheryBlurRadius": 1.0,
+   "peripheryTemporalAlpha": 0.1599999964237213,
+   "stretchMode": 2,
+   "subrectBlendMode": 0,
+   "subrectDitherStrength": 1.0,
+   "subrectFalloffCurve": 1.0,
+   "subrectFeatherWidth": 64.0,
+   "subrectMaskMode": 0
+  },
+  "frameGenerationAllowInMenus": false,
+  "frameGenerationForceEnable": 0,
+  "frameGenerationMode": 0,
+  "frameLimitMode": 1,
+  "fsr4RuntimeEnable": true,
+  "fsr4RuntimeSelectionSchemaVersion": 2,
+  "neuralRenderingContexts": {
+   "dialogue": {
+    "region": 0,
+    "run": true,
+    "scope": 0
+   },
+   "normal": {
+    "region": 0,
+    "run": true,
+    "scope": 0
+   }
+  },
+  "neuralRenderingEnabled": false,
+  "neuralRenderingTuning": {
+   "allowUnverifiedRuntime": false,
+   "crossEyeGain": true,
+   "eyeToneStrength": 1.0,
+   "foliageToneStrength": 1.0,
+   "hairToneStrength": 1.0,
+   "intensity": 1.0,
+   "landscapeToneStrength": 1.0,
+   "localStructureStrength": 1.0,
+   "localToneStrength": 1.0,
+   "materialMapFilter": 255,
+   "materialMapMode": 0,
+   "materialStrength": false,
+   "mirrorEyes": false,
+   "modelGuidedUpsample": true,
+   "modelPreset": 1,
+   "modelScale": 1.0,
+   "modelVerify": false,
+   "parallelEyes": true,
+   "regionFit": 0,
+   "regionFollowFoveation": true,
+   "regionGroup": false,
+   "regionOfInterest": false,
+   "regionOverlay": false,
+   "runtimeVariant": "",
+   "sbsEvaluate": false,
+   "showMaterialMap": false,
+   "skinStructureStrength": -1.0,
+   "skinToneStrength": 1.0,
+   "skipFrameGapMode": 0,
+   "skipFrameReuse": false,
+   "strengthCloth": 1.0,
+   "strengthEdgeSoftness": 2,
+   "strengthEyes": 1.0,
+   "strengthFoliage": 1.0,
+   "strengthHair": 1.0,
+   "strengthLandscape": 1.0,
+   "strengthMetal": 1.0,
+   "strengthOther": 1.0,
+   "strengthSkin": 1.0,
+   "style": 0,
+   "useAutoMask": true
+  },
+  "presetDLSS": 0,
+  "qualityMode": 1,
+  "reflexFPSLimit": 60.0,
+  "reflexLowLatencyBoost": false,
+  "reflexLowLatencyMode": false,
+  "reflexUseFPSLimit": false,
+  "reflexUseMarkersToOptimize": false,
+  "renderAtUpscaleRes": true,
+  "sharpnessDLSS": 1.0,
+  "sharpnessEnabledDLSS": true,
+  "sharpnessFSR": 0.0,
+  "streamlineLogLevel": 0,
+  "upscaleMethod": 3,
+  "upscaleMethodNoDLSS": 1,
+  "vrRenderScale": 0.0
+ },
+ "VR": {
+  "DynamicNearClip": false,
+  "DynamicNearClipReadout": false,
+  "EnableDepthBufferCullingExterior": true,
+  "EnableDepthBufferCullingInterior": true,
+  "EnableSSRFoveation": false,
+  "EnableSSRFoveationHardCutoff": false,
+  "EnableStereoBlend": false,
+  "FitMenuToDesktop": false,
+  "MinOccludeeBoxExtent": 10.0,
+  "MinimumNearClip": 0.10000000149011612,
+  "NearDistanceScale": 0.25,
+  "NormalNearClip": 5.0,
+  "ReprojectDebugMode": 0,
+  "RestoreSpeed": 0.30000001192092896,
+  "StereoBlendColorThreshold": 0.019999999552965164,
+  "StereoBlendDepthSigma": 0.009999999776482582,
+  "StereoBlendMaxFactor": 0.10000000149011612,
+  "StereoOptimizations": {
+   "ClassifyWithDepthHistory": true,
+   "DebugDepthMap": false,
+   "DebugSkipMerge": false,
+   "DirectionalOcclusionRatio": 0.8999999761581421,
+   "DisocclusionDepthThreshold": 0.009999999776482582,
+   "EdgeDepthThreshold": 0.05000000074505806,
+   "FoveatedRegionCenterX": 0.5,
+   "FoveatedRegionCenterY": 0.5,
+   "FoveatedRegionRadius": 0.30000001192092896,
+   "FullBlendDistance": 0.0,
+   "MinEdgeDistance": 5000.0,
+   "ReclassifyAfterRepair": true,
+   "RepairFromEye0Depth": true,
+   "StereoMode": "Off",
+   "UseEyeTracking": false
+  },
+  "VROverlayCloseKeys": 32,
+  "VROverlayOpenKeys": 65568,
+  "mouseDeadzone": 0.10000000149011612
+ },
+ "Vanilla Fresnel": {
+  "BaseF0Multiplier": 0.3199999928474426,
+  "ComplexMaterialF0Multiplier": 1.0,
+  "CubemapToF0Multiplier": 1.0,
+  "Enable": 0,
+  "EnableDynamicCubemapsConversion": 0,
+  "EnableEyeSpecialHandling": 1,
+  "EnableGGX": 0,
+  "EnableGGXOnGrass": 0,
+  "MinF0": 0.019999999552965164,
+  "RoughnessMultiplier": 1.0,
+  "SpecularRoughnessBlend": 1.0
+ },
+ "Version": "2-29-0-0",
+ "Weather Picker": {
+  "Enabled": false,
+  "Position": [
+   50.0,
+   50.0
+  ],
+  "PositionSet": false,
+  "ShowInOverlay": false
+ },
+ "Wetness Effects": {
+  "CharacterCoatIntensity": 5.0,
+  "CharacterDryTime": 10.0,
+  "CharacterRainActivityMultiplier": 2.5,
+  "CharacterSpotDebug": 0,
+  "CharacterSpotDensity": 1.0,
+  "CharacterSpotNormalStrength": 0.75,
+  "CharacterSpotRadius": 0.75,
+  "CharacterSpotRoughness": 0.10000000149011612,
+  "CharacterSpotStrength": 1.0,
+  "CharacterWetSheen": 0.550000011920929,
+  "DebugSettings": {
+   "EnableIntExOverride": false,
+   "EnablePuddleOverride": false,
+   "EnableRainOverride": false,
+   "EnableWetnessOverride": false,
+   "PuddleWetnessOverride": [
+    0.0,
+    0.0
+   ],
+   "RainOverride": [
+    0.0,
+    0.0
+   ],
+   "WetnessOverride": [
+    0.0,
+    0.0
+   ]
+  },
+  "EnableCharacterRainSpots": 1,
+  "EnableRaindropFx": 1,
+  "EnableRipples": 1,
+  "EnableSplashes": 1,
+  "EnableVanillaRipples": 0,
+  "EnableWeaponRainDrops": 1,
+  "EnableWetnessEffects": 1,
+  "GrassWetnessRoughness": 0.11999999731779099,
+  "HairWetness": 0.949999988079071,
+  "MaxPuddleWetness": 1.5,
+  "MaxRainWetness": 1.0,
+  "MaxShoreWetness": 1.0,
+  "MinRainWetness": 0.6499999761581421,
+  "PuddleMaxAngle": 0.949999988079071,
+  "PuddleMinWetness": 0.8500000238418579,
+  "PuddleRadius": 1.0,
+  "RaindropChance": 1.0,
+  "RaindropFxRange": 1000.0,
+  "RaindropGridSize": 4.0,
+  "RaindropInterval": 1.0,
+  "RippleBreadth": 0.5,
+  "RippleLifetime": 0.5,
+  "RippleRadius": 1.0,
+  "RippleStrength": 1.0,
+  "ShoreRange": 32,
+  "SplashesLifetime": 10.0,
+  "SplashesMaxRadius": 0.5,
+  "SplashesMinRadius": 0.30000001192092896,
+  "SplashesStrength": 1.0499999523162842,
+  "WeatherTransitionSpeed": 3.0
+ },
+ "Wind": {
+  "enableAmbientGrassWind": true,
+  "enableGrassWindSpring": true,
+  "enableGrassWindSpringBend": true,
+  "enableTrunkBend": true,
+  "enableWindFieldGustDistortion": true,
+  "grassTransientBendStrength": 32.5,
+  "grassTransientFlutterFrequency": 6.0,
+  "grassTransientFlutterHalfLife": 0.15000000596046448,
+  "grassTransientFlutterStrength": 1.0,
+  "grassWindCompressionToBend": 0.5,
+  "grassWindFlutterAmplitudeResponse": [
+   1.0,
+   1.5,
+   2.0
+  ],
+  "grassWindFlutterFrequency": 1.0,
+  "grassWindFlutterGustInfluence": 2.0,
+  "grassWindFlutterStrength": 1.0099999904632568,
+  "grassWindFlutterWaveScale": 2.0,
+  "grassWindMaximumTilt": 89.0,
+  "grassWindResponse": 13.0,
+  "grassWindSensitivity": 2.5,
+  "grassWindSpringDamping": 0.8199999928474426,
+  "grassWindSpringFrequency": 4.010000228881836,
+  "grassWindSpringQuality": [
+   {
+    "maxDistance": 3000.0,
+    "textureSize": 1024
+   },
+   {
+    "maxDistance": 6262.0,
+    "textureSize": 512
+   },
+   {
+    "maxDistance": 12000.0,
+    "textureSize": 256
+   }
+  ],
+  "overrideTrunkWindIntensity": false,
+  "processFarRangeTransients": true,
+  "processMidRangeTransients": true,
+  "treeLeafBaseWindFlutterGain": 5.0,
+  "treeTransientSpringDamping": 0.699999988079071,
+  "treeTransientSpringFrequency": 2.0,
+  "treeWindGustScale": 1.0,
+  "treeWindGustSoftLimit": 0.75,
+  "treeWindSpringDamping": 0.699999988079071,
+  "treeWindSpringFrequency": 0.6000000238418579,
+  "trunkWindBendSensitivity": 1.0199999809265137,
+  "trunkWindIntensityOverride": 1.0,
+  "windEffects": {
+   "dragon": {
+    "crashImpact": {
+     "distance": 3200.0,
+     "propagationSpeed": 2600.0,
+     "strength": 3.0,
+     "waveHalfWidth": 500.0
+    },
+    "crashesEnabled": true,
+    "enabled": true,
+    "forcefulImpact": {
+     "distance": 2200.0,
+     "propagationSpeed": 2200.0,
+     "strength": 1.7999999523162842,
+     "waveHalfWidth": 360.0
+    },
+    "impactDecayTime": 2.0,
+    "impactDeduplicationTime": 0.30000001192092896,
+    "landingsEnabled": true,
+    "normalImpact": {
+     "distance": 1400.0,
+     "propagationSpeed": 1800.0,
+     "strength": 1.5,
+     "waveHalfWidth": 240.0
+    },
+    "shoutsEnabled": true,
+    "strength": 1.0,
+    "trackingDistance": 12000.0,
+    "wingbeatDecayTime": 1.1200000047683716,
+    "wingbeatDistance": 2392.0,
+    "wingbeatFallbackCooldown": 0.10000000149011612,
+    "wingbeatPropagationSpeed": 2200.0,
+    "wingbeatStrength": 1.600000023841858,
+    "wingbeatWaveHalfWidth": 238.0,
+    "wingbeatsEnabled": true
+   },
+   "explosions": {
+    "decayTime": 0.8999999761581421,
+    "enabled": true,
+    "intensity": 1.0,
+    "radiusMultiplier": 1.0
+   },
+   "fusRoDah": {
+    "decayTime": 0.6200000047683716,
+    "distanceMultiplier": 3.0,
+    "enabled": true,
+    "intensity": 1.0,
+    "speedMultiplier": 1.0,
+    "widthMultiplier": 1.6100000143051147
+   },
+   "heavyImpacts": {
+    "beastTransformation": {
+     "decayTime": 1.2999999523162842,
+     "distance": 1700.0,
+     "propagationSpeed": 1900.0,
+     "strength": 1.7999999523162842,
+     "waveHalfWidth": 320.0
+    },
+    "centurionHeavyAttack": {
+     "decayTime": 1.100000023841858,
+     "distance": 1800.0,
+     "propagationSpeed": 2100.0,
+     "strength": 2.0,
+     "waveHalfWidth": 300.0
+    },
+    "deduplicationTime": 0.3499999940395355,
+    "dragonGroundAttack": {
+     "decayTime": 1.2000000476837158,
+     "distance": 2000.0,
+     "propagationSpeed": 2200.0,
+     "strength": 2.200000047683716,
+     "waveHalfWidth": 340.0
+    },
+    "enabled": true,
+    "giantClub": {
+     "decayTime": 1.399999976158142,
+     "distance": 2200.0,
+     "propagationSpeed": 2200.0,
+     "strength": 2.5,
+     "waveHalfWidth": 360.0
+    },
+    "mammothHeavyAttack": {
+     "decayTime": 1.2000000476837158,
+     "distance": 1900.0,
+     "propagationSpeed": 2000.0,
+     "strength": 2.0,
+     "waveHalfWidth": 320.0
+    },
+    "powerAttack": {
+     "coneHalfAngle": 40.0,
+     "decayTime": 0.6499999761581421,
+     "distance": 1000.0,
+     "propagationSpeed": 2800.0,
+     "strength": 0.8999999761581421,
+     "waveHalfWidth": 200.0
+    },
+    "powerAttacks": true,
+    "shieldCharge": {
+     "coneHalfAngle": 45.0,
+     "decayTime": 0.699999988079071,
+     "distance": 1100.0,
+     "propagationSpeed": 2800.0,
+     "strength": 1.2999999523162842,
+     "waveHalfWidth": 220.0
+    },
+    "strength": 1.0,
+    "trackingDistance": 12000.0,
+    "trollPowerAttack": {
+     "decayTime": 1.0,
+     "distance": 1300.0,
+     "propagationSpeed": 1800.0,
+     "strength": 1.399999976158142,
+     "waveHalfWidth": 260.0
+    }
+   },
+   "projectileMagic": {
+    "decayTime": 0.6499999761581421,
+    "dragonStrength": 1.350000023841858,
+    "enabled": true,
+    "impactStrength": 0.800000011920929,
+    "launchStrength": 0.699999988079071,
+    "radiusMultiplier": 1.0
+   },
+   "spellShout": {
+    "cyclone": true,
+    "elementalBreath": true,
+    "enabled": true,
+    "masterDestruction": true,
+    "strength": 1.0,
+    "whirlwindSprint": true
+   },
+   "stormCall": {
+    "decayTime": 0.800000011920929,
+    "enabled": true,
+    "radius": 900.0,
+    "strength": 1.0
+   },
+   "weaponThrowVR": {
+    "bowLength": 320.0,
+    "decayTime": 0.6000000238418579,
+    "enabled": true,
+    "fullStrengthSpeed": 1800.0,
+    "impactStrength": 0.800000011920929,
+    "launchStrength": 0.6499999761581421,
+    "minimumSpeed": 150.0,
+    "radius": 220.0,
+    "strength": 1.0,
+    "wakeLength": 900.0
+   }
+  },
+  "windFieldDirectionTransitionDuration": 15.0,
+  "windFieldGustAdvectionMultiplier": 0.9300000071525574,
+  "windFieldGustAdvectionResponse": [
+   0.20000000298023224,
+   0.5,
+   0.75
+  ],
+  "windFieldGustAmplitude": 1.0,
+  "windFieldGustCoverage": 0.5,
+  "windFieldGustCrosswindScale": 563.0,
+  "windFieldGustDistortionScale": 1.0,
+  "windFieldGustDistortionSpeed": 0.8799999952316284,
+  "windFieldGustDistortionStrength": 1.0,
+  "windFieldGustEdgeSoftness": 0.3100000023841858,
+  "windFieldGustScale": 409.0
+ }
+}

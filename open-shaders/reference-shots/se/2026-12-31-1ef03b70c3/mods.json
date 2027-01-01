@@ -1,0 +1,723 @@
+{
+ "game": "Skyrim SE 1.7.104.0",
+ "skse": "SKSE 2.3.1",
+ "listed": "2027-01-01",
+ "plugins_md5": "22a4bf84e36f238504ca89bd4b6c5b70",
+ "private_plugins": 1,
+ "mods": [
+  {
+   "name": "[Dint999] BDOR Hairs SSE 0.24",
+   "file": "",
+   "version": "",
+   "page": null,
+   "note": "no public page recorded",
+   "picture": false
+  },
+  {
+   "name": "Address Library for SKSE Plugins",
+   "file": "Address Library All in One (1.7.104.0) v13",
+   "version": "13",
+   "page": "https://www.nexusmods.com/skyrimspecialedition/mods/32444",
+   "note": "",
+   "picture": false
+  },
+  {
+   "name": "Artesian Cloaks of Skyrim",
+   "file": "Artesian Cloaks of Skyrim FOMOD",
+   "version": "1.3.0",
+   "page": "https://www.nexusmods.com/skyrimspecialedition/mods/17416",
+   "note": "",
+   "picture": false
+  },
+  {
+   "name": "Auto Input Switch",
+   "file": "Auto Input Switch",
+   "version": "1.3.1",
+   "page": "https://www.nexusmods.com/skyrimspecialedition/mods/54309",
+   "note": "",
+   "picture": false
+  },
+  {
+   "name": "BodySlide and Outfit Studio",
+   "file": "BodySlide and Outfit Studio - v5.8.2",
+   "version": "5.8.2",
+   "page": "https://www.nexusmods.com/skyrimspecialedition/mods/201",
+   "note": "",
+   "picture": false
+  },
+  {
+   "name": "Caliente's Beautiful Bodies Enhancer -CBBE-",
+   "file": "Caliente's Beautiful Bodies Enhancer CBBE - v2.0.3",
+   "version": "2.0.3",
+   "page": "https://www.nexusmods.com/skyrimspecialedition/mods/198",
+   "note": "",
+   "picture": false
+  },
+  {
+   "name": "CBBE 3BA (3BBB)",
+   "file": "",
+   "version": "2.48",
+   "page": "https://www.nexusmods.com/skyrimspecialedition/mods/30174",
+   "note": "",
+   "picture": false
+  },
+  {
+   "name": "Caliente's Beautiful Bodies Enhancer -CBBE-",
+   "file": "CBBE AE-CC Outfits",
+   "version": "2.0.3",
+   "page": "https://www.nexusmods.com/skyrimspecialedition/mods/198",
+   "note": "",
+   "picture": false
+  },
+  {
+   "name": "HDT-SMP for Cloaks and Capes",
+   "file": "Cloaks and Capes SMP",
+   "version": "1.1",
+   "page": "https://www.nexusmods.com/skyrimspecialedition/mods/55030",
+   "note": "page is hidden",
+   "picture": false
+  },
+  {
+   "name": "Cloaks Of Skyrim Retextured SE",
+   "file": "",
+   "version": "",
+   "page": "https://www.nexusmods.com/skyrimspecialedition/mods/42558",
+   "note": "",
+   "picture": false
+  },
+  {
+   "name": "Artesian Cloaks of Skyrim",
+   "file": "",
+   "version": "",
+   "page": "https://www.nexusmods.com/skyrimspecialedition/mods/17416",
+   "note": "",
+   "picture": false
+  },
+  {
+   "name": "Cloaks of Skyrim",
+   "file": "Cloaks of Skyrim SSE - v1.2.1",
+   "version": "1.2.1",
+   "page": "https://www.nexusmods.com/skyrimspecialedition/mods/6369",
+   "note": "",
+   "picture": false
+  },
+  {
+   "name": "Cloaks of Skyrim HD SSE",
+   "file": "Cloaks of Skyrim HD",
+   "version": "1.0",
+   "page": "https://www.nexusmods.com/skyrimspecialedition/mods/29258",
+   "note": "",
+   "picture": false
+  },
+  {
+   "name": "ConsolePlusPlus",
+   "file": "",
+   "version": "1.5.1",
+   "page": "https://www.nexusmods.com/skyrimspecialedition/mods/79975",
+   "note": "",
+   "picture": false
+  },
+  {
+   "name": "ConsoleUtilSSE NG",
+   "file": "",
+   "version": "1.6.1",
+   "page": "https://www.nexusmods.com/skyrimspecialedition/mods/76649",
+   "note": "",
+   "picture": false
+  },
+  {
+   "name": "DCMF - Dynamic Character Modifier Framework",
+   "file": "DCMF",
+   "version": "1.6.2",
+   "page": "https://www.nexusmods.com/skyrimspecialedition/mods/194023",
+   "note": "",
+   "picture": false
+  },
+  {
+   "name": "DDV - Elanor Timeless Elegance 3BA SMP",
+   "file": "DD - Elanor Timeless Elegance",
+   "version": "2.1",
+   "page": "https://www.nexusmods.com/skyrimspecialedition/mods/147497",
+   "note": "",
+   "picture": false
+  },
+  {
+   "name": "DDV - Tara Dress by Vergi",
+   "file": "DD - Tara dres by Vergi",
+   "version": "3.2",
+   "page": "https://www.nexusmods.com/skyrimspecialedition/mods/154626",
+   "note": "",
+   "picture": false
+  },
+  {
+   "name": "DDV - Einar Idun wardrobe CBBE  SMP",
+   "file": "DD   Einar Wardrobe II",
+   "version": "5.6",
+   "page": "https://www.nexusmods.com/skyrimspecialedition/mods/156290",
+   "note": "",
+   "picture": false
+  },
+  {
+   "name": "DDV  Nocturnal II Robe CBBE 3BA FSMP",
+   "file": "DDV - Nocturnal Robe II by Vergi",
+   "version": "4.0",
+   "page": "https://www.nexusmods.com/skyrimspecialedition/mods/164917",
+   "note": "",
+   "picture": false
+  },
+  {
+   "name": "Detail Maps",
+   "file": "Detail Maps",
+   "version": "2.0.0",
+   "page": "https://www.nexusmods.com/skyrimspecialedition/mods/197436",
+   "note": "",
+   "picture": true
+  },
+  {
+   "name": "Dynamic Armor Variants",
+   "file": "",
+   "version": "1.0.5",
+   "page": "https://www.nexusmods.com/skyrimspecialedition/mods/65963",
+   "note": "",
+   "picture": false
+  },
+  {
+   "name": "Dynamic Wind Framework",
+   "file": "",
+   "version": "1.5",
+   "page": "https://www.nexusmods.com/skyrimspecialedition/mods/177023",
+   "note": "",
+   "picture": true
+  },
+  {
+   "name": "Dynamic Window Shadows",
+   "file": "",
+   "version": "1.0.2",
+   "page": "https://www.nexusmods.com/skyrimspecialedition/mods/202897",
+   "note": "",
+   "picture": true
+  },
+  {
+   "name": "DynamicArmorVariants-1.7.104-Patch",
+   "file": "DynamicArmorVariants 1.7.99 Compatibility Patch",
+   "version": "1.1.0",
+   "page": "https://www.nexusmods.com/skyrimspecialedition/mods/189578",
+   "note": "",
+   "picture": false
+  },
+  {
+   "name": "DCMF - Dynamic Sun Exposure - Procedural Tan",
+   "file": "DynamicSunExposure",
+   "version": "1.0.1",
+   "page": "https://www.nexusmods.com/skyrimspecialedition/mods/201828",
+   "note": "",
+   "picture": true
+  },
+  {
+   "name": "Dynamic Wind - Skyrim",
+   "file": "DynamicWindSkyrim",
+   "version": "1",
+   "page": "https://www.nexusmods.com/skyrimspecialedition/mods/177024",
+   "note": "",
+   "picture": true
+  },
+  {
+   "name": "ENB Particle Lights for Alchemy and Enchanting Tables",
+   "file": "",
+   "version": "1.0",
+   "page": "https://www.nexusmods.com/skyrimspecialedition/mods/55695",
+   "note": "",
+   "picture": true
+  },
+  {
+   "name": "Face Discoloration Fix",
+   "file": "Face Discoloration Fix SE",
+   "version": "1.0.4",
+   "page": "https://www.nexusmods.com/skyrimspecialedition/mods/42441",
+   "note": "",
+   "picture": false
+  },
+  {
+   "name": "Fur Shader Armors",
+   "file": "Fur Shader Armors   Textures",
+   "version": "1.23",
+   "page": "https://www.nexusmods.com/skyrimspecialedition/mods/74118",
+   "note": "",
+   "picture": false
+  },
+  {
+   "name": "SOFTBODY - More perfect physical collision of the body",
+   "file": "GT Softbody V3.38",
+   "version": "v3.38",
+   "page": "https://www.nexusmods.com/skyrimspecialedition/mods/152103",
+   "note": "",
+   "picture": false
+  },
+  {
+   "name": "HDT-SMP Robes Extravaganza",
+   "file": "HDT SMP Robes Extravaganza",
+   "version": "5",
+   "page": "https://www.nexusmods.com/skyrimspecialedition/mods/200525",
+   "note": "",
+   "picture": false
+  },
+  {
+   "name": "HDT-SMP Vanilla Armors",
+   "file": "HDT SMP Vanilla Armors",
+   "version": "2.1",
+   "page": "https://www.nexusmods.com/skyrimspecialedition/mods/142450",
+   "note": "",
+   "picture": false
+  },
+  {
+   "name": "HDT-SMP Racemenu Hair or Wigs - Xing - Dint999 - Fuse00 - HHairstyles - KS - HG - SG - NO RING Version",
+   "file": "HDT-SMP Hairs and Wigs - FOMOD",
+   "version": "1.21",
+   "page": "https://www.nexusmods.com/skyrimspecialedition/mods/43120",
+   "note": "",
+   "picture": false
+  },
+  {
+   "name": "Heels Sound  1.5 SSE",
+   "file": "",
+   "version": "",
+   "page": null,
+   "note": "no page recorded for this version; 1.6 is [62502](https://www.nexusmods.com/skyrimspecialedition/mods/62502)",
+   "picture": false
+  },
+  {
+   "name": "Helios",
+   "file": "",
+   "version": "2.01",
+   "page": "https://www.nexusmods.com/skyrimspecialedition/mods/181533",
+   "note": "",
+   "picture": true
+  },
+  {
+   "name": "Helmet Overlay Addon",
+   "file": "",
+   "version": "1.0.0.12",
+   "page": "https://www.nexusmods.com/skyrimspecialedition/mods/93800",
+   "note": "",
+   "picture": false
+  },
+  {
+   "name": "Helmet Overlays - Improved 1st Person Experience",
+   "file": "Helmet Overlays (Improved 1st person experience)",
+   "version": "2.5.2",
+   "page": "https://www.nexusmods.com/skyrimspecialedition/mods/35605",
+   "note": "",
+   "picture": false
+  },
+  {
+   "name": "Helmet Overlays Enhanced Edition",
+   "file": "",
+   "version": "2.8",
+   "page": "https://www.nexusmods.com/skyrimspecialedition/mods/189092",
+   "note": "",
+   "picture": false
+  },
+  {
+   "name": "Helmet Toggle 2",
+   "file": "Helmet Toggle 2",
+   "version": "3.6.3",
+   "page": "https://www.nexusmods.com/skyrimspecialedition/mods/100617",
+   "note": "",
+   "picture": false
+  },
+  {
+   "name": "ISL Helper SKSE",
+   "file": "",
+   "version": "1.0.6",
+   "page": "https://www.nexusmods.com/skyrimspecialedition/mods/179132",
+   "note": "",
+   "picture": false
+  },
+  {
+   "name": "KS Hairdos - HDT SMP (Physics)",
+   "file": "KS Hairdos SMP",
+   "version": "1.5.0",
+   "page": "https://www.nexusmods.com/skyrimspecialedition/mods/31300",
+   "note": "",
+   "picture": false
+  },
+  {
+   "name": "KS Hairdos SSE",
+   "file": "",
+   "version": "1.10",
+   "page": "https://www.nexusmods.com/skyrimspecialedition/mods/6817",
+   "note": "",
+   "picture": false
+  },
+  {
+   "name": "Light Placer",
+   "file": "",
+   "version": "5.0.0",
+   "page": "https://www.nexusmods.com/skyrimspecialedition/mods/127557",
+   "note": "",
+   "picture": true
+  },
+  {
+   "name": "Luma Utility",
+   "file": "",
+   "version": "2.1.0.0",
+   "page": "https://www.nexusmods.com/skyrimspecialedition/mods/177961",
+   "note": "",
+   "picture": false
+  },
+  {
+   "name": "Lux",
+   "file": "Lux (main plugin update)",
+   "version": "7.1",
+   "page": "https://www.nexusmods.com/skyrimspecialedition/mods/43158",
+   "note": "",
+   "picture": true
+  },
+  {
+   "name": "Lux Via",
+   "file": "Lux Via (main)",
+   "version": "2.2",
+   "page": "https://www.nexusmods.com/skyrimspecialedition/mods/63588",
+   "note": "",
+   "picture": true
+  },
+  {
+   "name": "MCM Helper",
+   "file": "",
+   "version": "1.6.3",
+   "page": "https://www.nexusmods.com/skyrimspecialedition/mods/53000",
+   "note": "",
+   "picture": false
+  },
+  {
+   "name": "Mini's Micro-Systems Framework (MMSF)",
+   "file": "MMSF",
+   "version": "2.1.0.0",
+   "page": "https://www.nexusmods.com/skyrimspecialedition/mods/183073",
+   "note": "",
+   "picture": false
+  },
+  {
+   "name": "Modex - A Mod Explorer Menu (AddItemMenu)",
+   "file": "Modex - A Mod Explorer Menu - v3.0.2",
+   "version": "v3.0.2",
+   "page": "https://www.nexusmods.com/skyrimspecialedition/mods/137877",
+   "note": "",
+   "picture": false
+  },
+  {
+   "name": "Modex - A Mod Explorer Menu (AddItemMenu)",
+   "file": "Modex - Community Kit Hub",
+   "version": "v1.0.1",
+   "page": "https://www.nexusmods.com/skyrimspecialedition/mods/137877",
+   "note": "",
+   "picture": false
+  },
+  {
+   "name": "Mu Dynamic NormalMap",
+   "file": "Mu Dynamic NormalMap",
+   "version": "2.1.13",
+   "page": "https://www.nexusmods.com/skyrimspecialedition/mods/154657",
+   "note": "",
+   "picture": true
+  },
+  {
+   "name": "Nature of the Wild Lands -  forest and trees improvement mod",
+   "file": "Nature of the Wild Lands",
+   "version": "3.14",
+   "page": "https://www.nexusmods.com/skyrimspecialedition/mods/63604",
+   "note": "",
+   "picture": true
+  },
+  {
+   "name": "No Bethesda intro",
+   "file": "Main file",
+   "version": "1",
+   "page": "https://www.nexusmods.com/skyrimspecialedition/mods/1088",
+   "note": "",
+   "picture": false
+  },
+  {
+   "name": "OpenShaders-NR-Runtime-310.9.16",
+   "file": "",
+   "version": "310.9.16",
+   "page": null,
+   "note": "local package of NVIDIA runtime files, used only with Neural Rendering on",
+   "picture": true
+  },
+  {
+   "name": "powerofthree's Papyrus Extender",
+   "file": "Papyrus Extender",
+   "version": "6.5.2",
+   "page": "https://www.nexusmods.com/skyrimspecialedition/mods/22854",
+   "note": "",
+   "picture": false
+  },
+  {
+   "name": "Papyrus Tweaks NG",
+   "file": "Papyrus Tweaks 4.2.1",
+   "version": "4.2.1",
+   "page": "https://www.nexusmods.com/skyrimspecialedition/mods/77779",
+   "note": "",
+   "picture": false
+  },
+  {
+   "name": "PapyrusUtil SE - Modders Scripting Utility Functions",
+   "file": "PapyrusUtil AE SE - Scripting Utility Functions",
+   "version": "4.8",
+   "page": "https://www.nexusmods.com/skyrimspecialedition/mods/13048",
+   "note": "",
+   "picture": false
+  },
+  {
+   "name": "powerofthree's Tweaks",
+   "file": "",
+   "version": "1.17.1",
+   "page": "https://www.nexusmods.com/skyrimspecialedition/mods/51073",
+   "note": "",
+   "picture": false
+  },
+  {
+   "name": "Re-Modernize (3BA)",
+   "file": "Re-Modernize - Clothes",
+   "version": "1.1",
+   "page": "https://www.nexusmods.com/skyrimspecialedition/mods/90898",
+   "note": "",
+   "picture": false
+  },
+  {
+   "name": "SKSE Menu Framework",
+   "file": "",
+   "version": "3.14.1",
+   "page": "https://www.nexusmods.com/skyrimspecialedition/mods/120352",
+   "note": "",
+   "picture": false
+  },
+  {
+   "name": "Bone Limit Extender",
+   "file": "skyrimbonelimitfx-main-1.0.0.3",
+   "version": "1.0.0.3",
+   "page": "https://www.nexusmods.com/skyrimspecialedition/mods/177636",
+   "note": "",
+   "picture": false
+  },
+  {
+   "name": "SkyUI - VR",
+   "file": "SkyUI VR",
+   "version": "1.2.2",
+   "page": "https://www.nexusmods.com/skyrimspecialedition/mods/91535",
+   "note": "",
+   "picture": false
+  },
+  {
+   "name": "SkyUI",
+   "file": "",
+   "version": "6.11",
+   "page": "https://www.nexusmods.com/skyrimspecialedition/mods/12604",
+   "note": "",
+   "picture": false
+  },
+  {
+   "name": "SSE Display Tweaks",
+   "file": "",
+   "version": "0.5.25",
+   "page": "https://www.nexusmods.com/skyrimspecialedition/mods/34705",
+   "note": "",
+   "picture": true
+  },
+  {
+   "name": "True Light",
+   "file": "",
+   "version": "3.6.5",
+   "page": "https://www.nexusmods.com/skyrimspecialedition/mods/135488",
+   "note": "",
+   "picture": true
+  },
+  {
+   "name": "Unofficial Skyrim Special Edition Patch - USSEP",
+   "file": "Unofficial Skyrim Special Edition Patch",
+   "version": "4.3.9a",
+   "page": "https://www.nexusmods.com/skyrimspecialedition/mods/266",
+   "note": "",
+   "picture": true
+  },
+  {
+   "name": "Vanilla hair remake",
+   "file": "Vanilla hair remake SMP - NPCs",
+   "version": "1.0.1",
+   "page": "https://www.nexusmods.com/skyrimspecialedition/mods/63979",
+   "note": "",
+   "picture": false
+  },
+  {
+   "name": "Vanilla hair remake",
+   "file": "Vanilla hair remake SMP - Wigs",
+   "version": "1.0.3",
+   "page": "https://www.nexusmods.com/skyrimspecialedition/mods/63979",
+   "note": "",
+   "picture": false
+  },
+  {
+   "name": "Viridian Knight Armor (CBBE - 3BA - UUNP - BHUNP - HIMBO - Vanilla - hdt-SMP)",
+   "file": "Viridian Knight Armor - Main File - 1K 2K Textures",
+   "version": "5.3",
+   "page": "https://www.nexusmods.com/skyrimspecialedition/mods/71568",
+   "note": "",
+   "picture": false
+  },
+  {
+   "name": "XP32 Maximum Skeleton Special Extended - XPMSSE",
+   "file": "XP32 Maximum Skeleton Special Extended",
+   "version": "5.06",
+   "page": "https://www.nexusmods.com/skyrimspecialedition/mods/1988",
+   "note": "",
+   "picture": false
+  },
+  {
+   "name": "Sword and Fairy - Yue Qingshu - hdt-SMP SSE (CBBE 3BA - BHUNP)",
+   "file": "Yue Qingshu - CBBE 3BA",
+   "version": "1.0",
+   "page": "https://www.nexusmods.com/skyrimspecialedition/mods/48379",
+   "note": "",
+   "picture": false
+  },
+  {
+   "name": "Zerofrost's Skaal Sentinel Armor",
+   "file": "Zerofrost's Skaal Sentinel - CBBE 3BA",
+   "version": "1.0fix",
+   "page": "https://www.nexusmods.com/skyrimspecialedition/mods/192258",
+   "note": "",
+   "picture": false
+  },
+  {
+   "name": "Zerofrost's Skaal Sentinel Armor",
+   "file": "",
+   "version": "1.2",
+   "page": "https://www.nexusmods.com/skyrimspecialedition/mods/192258",
+   "note": "",
+   "picture": false
+  },
+  {
+   "name": "Banner Physics (unreleased build)",
+   "file": "BannerPhysics.dll",
+   "version": "",
+   "page": "https://github.com/alandtse/skyrim-hdt-banners",
+   "note": "SKSE plugin, installed by hand",
+   "picture": false
+  },
+  {
+   "name": "Crash Logger",
+   "file": "CrashLogger.dll",
+   "version": "1.29.4",
+   "page": "https://github.com/alandtse/CrashLoggerSSE",
+   "note": "SKSE plugin, installed by hand",
+   "picture": false
+  },
+  {
+   "name": "devbench",
+   "file": "devbench.dll",
+   "version": "1.46.0",
+   "page": "https://github.com/alandtse/devbench",
+   "note": "SKSE plugin, installed by hand",
+   "picture": false
+  },
+  {
+   "name": "Engine Fixes",
+   "file": "EngineFixes.dll",
+   "version": "7.22.0",
+   "page": "https://github.com/alandtse/EngineFixesSkyrim64",
+   "note": "SKSE plugin, installed by hand",
+   "picture": false
+  },
+  {
+   "name": "Floating Damage NG",
+   "file": "FloatingDamageNG.dll",
+   "version": "1.8.0",
+   "page": "https://github.com/alandtse/FloatingDamageNG",
+   "note": "SKSE plugin, installed by hand",
+   "picture": false
+  },
+  {
+   "name": "FUCK",
+   "file": "FUCK.dll",
+   "version": "1.11.0",
+   "page": "https://github.com/Fuzzlesz/FUCK",
+   "note": "SKSE plugin, installed by hand",
+   "picture": false
+  },
+  {
+   "name": "GPUSMP Physics NG",
+   "file": "GPUSMPPhysicsNG.dll",
+   "version": "1.7.0",
+   "page": "https://github.com/alandtse/GPUSMPPhysicsNG",
+   "note": "SKSE plugin, installed by hand",
+   "picture": false
+  },
+  {
+   "name": "hdtSMP64",
+   "file": "hdtsmp64.dll",
+   "version": "4.3.0",
+   "page": "https://github.com/alandtse/hdtSMP64",
+   "note": "SKSE plugin, installed by hand",
+   "picture": false
+  },
+  {
+   "name": "Helmet Overlays NG",
+   "file": "HelmetOverlaysNG.dll",
+   "version": "1.0.3",
+   "page": "https://github.com/alandtse/HelmetOverlaysNG",
+   "note": "SKSE plugin, installed by hand",
+   "picture": false
+  }
+ ],
+ "plugins": [
+  "unofficial skyrim special edition patch.esp",
+  "True Light.esp",
+  "Helios.esp",
+  "Heels Sound.esm",
+  "Lux - Resources.esp",
+  "Lux Via.esp",
+  "SkyUI_SE.esp",
+  "Lux Via - plugin.esp",
+  "Cloaks.esp",
+  "DWS_Image Space.esp",
+  "MMSF.esp",
+  "DynamicWindSkyrim.esp",
+  "DynamicSunExposure.esp",
+  "DCMF.esp",
+  "DAV_HiddenEquipment.esp",
+  "DynamicArmorMenu.esp",
+  "Helmet Toggle 2.esp",
+  "Robes SMP - Vanilla Recolours.esp",
+  "KS Hairdo's.esp",
+  "KSHairdosSMP.esp",
+  "KSWigsSMP.esp",
+  "zerofrostFreaArmor.esp",
+  "DD - Elanor Timeless Elegance.esp",
+  "[Dint999] BDOr_Hairstyles.esp",
+  "MCMHelper.esp",
+  "XPMSE.esp",
+  "3BBB.esp",
+  "SOSPhysicsManager.esp",
+  "TerrainHelper.esp",
+  "Cloaks&Capes SMP.esp",
+  "Xing SMP Hairs and Wigs - Dint999.esp",
+  "Xing SMP Hairs and Wigs - Fuse.esp",
+  "Xing SMP Hairs and Wigs - HHairstyles.esp",
+  "[Caenarvon] Yue Qingshu.esp",
+  "Cloaks - Dawnguard.esp",
+  "Cloaks_SMP_Patch.esp",
+  "Vanilla hair remake SMP NPCs.esp",
+  "CBBE.esp",
+  "RaceMenuMorphsCBBE.esp",
+  "Cloaks - USSEP Patch.esp",
+  "ScribeOverlays.esp",
+  "Vanilla hair remake SMP.esp",
+  "KSA_vdk.esp",
+  "HDT SMP Object - Simple.esp",
+  "DD - Tara Dress by Vergi.esp",
+  "DDV - Nocturnal Robe by Vergi.esp",
+  "DD - Einar Wardrobe.esp",
+  "Lux.esp"
+ ]
+}
